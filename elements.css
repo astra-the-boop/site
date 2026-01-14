@@ -1,0 +1,17 @@
+.site-box > a > p {
+    color: #442333;
+    font-weight: bold;
+    z-index: 999;
+	font-family:Comic Sans MS;
+}
+.site-box::after {
+    position: absolute;
+    content: url("https://astracelestine.nekoweb.org/img/sitebox.png");
+    left: 0;
+    top: 0;}
+
+.follow{
+	background: pink;
+	border-color: #ab486e;
+	color: #ab486e;
+	font-family: monospace;}

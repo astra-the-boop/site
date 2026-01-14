@@ -1,0 +1,2102 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    	<link rel="stylesheet" href="https://ultrakill.nekoweb.org/onionring.css">
+        <title>~/Users/astra.celestine/resources/index.html</title>
+        <style>
+        
+        
+        	@font-face {
+        		font-family: "lcd";
+        		src: url("https://file.garden/Z1rkYOKl12fQ7vD8/font/fonts-DSEG_v046/DSEG7-Modern/DSEG7Modern-BoldItalic.woff");
+        	}
+        	@font-face{
+            font-family: "lcd-matrix";
+            src: url("https://file.garden/Z1rkYOKl12fQ7vD8/font/LEDCalculator.ttf");
+            }
+        	@font-face {
+			    font-family: "ChicagoFLF";
+			    src: url('/img/ChicagoFLF.ttf');
+			}
+			@font-face {
+				font-family: "lcd-matrix-backup";
+				src: url('/img/DotGothic16-Regular.ttf');
+			}
+        	
+            .crt::before {
+                content: " ";
+                display: block;
+                position: fixed;
+                top: 0;
+                left: 0;
+                bottom: 0;
+                right: 0;
+                background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+                z-index:10;
+                background-size: 100% 2px, 3px 100%;
+                pointer-events: none;
+            }
+
+            @keyframes flicker {
+                0% { opacity: 0.27861; }
+                5% { opacity: 0.34769; }
+                10% { opacity: 0.23604; }
+                15% { opacity: 0.10626; }
+                20% { opacity: 0.18128; }
+                25% { opacity: 0.10626; }
+                30% { opacity: 0.18128; }
+                35% { opacity: 0.23604; }
+            }
+
+            .crt::after {
+                content: " ";
+                display: block;
+                position: fixed;
+                top: 0;
+                left: 0;
+                bottom: 0;
+                right: 0;
+                background: rgba(18, 16, 16, 0.1);
+                opacity: 0;
+                z-index: 50;
+                pointer-events: none;
+                animation: flicker 0.15s infinite;
+                
+                /* apply a natural box layout model to all elements */
+			
+				/*! system.css v0.1.11 - https://github.com/sakofchit/system.css */
+
+				/* Font Faces */
+				@font-face {
+				  font-family: Chicago;
+				  src: url(ChicagoFLF.woff) format("woff");
+				  src: url(ChicagoFLF.woff2) format("woff2");
+				}
+				
+				@font-face {
+				  font-family: Monaco;
+				  src: url(monaco.woff) format("woff");
+				  src: url(monaco.woff2) format("woff2");
+				}
+				
+				@font-face {
+				  font-family: Chicago_12;
+				  src: url(ChiKareGo2.woff) format("woff");
+				  src: url(ChiKareGo2.woff2) format("woff2");
+				}
+				
+				@font-face {
+				  font-family: Geneva_9;
+				  src: url(FindersKeepers.woff) format("woff");
+				  src: url(FindersKeepers.woff2) format("woff2");
+				}
+				
+				
+
+        </style>
+        
+
+    </head>
+    
+    <body style="background-image: url('https://file.garden/Z1rkYOKl12fQ7vD8/img/Stars.gif')">
+    	<div id="listening" style="min-width: 70px; max-width:70px;min-height: 60px; max-height:60px; overflow-y:disabled;background-color: #1b3312; position: absolute; margin-left: 172px;margin-top: 83px; font-family:lcd-matrix, lcd-matrix-backup; color:#3ce84b">
+    		
+    	</div>
+    	<!-- https://files.catbox.moe/rcxtj8.png -->
+    	<img src="https://file.garden/Z1rkYOKl12fQ7vD8/img/wz6dnk.png" style="display:none">
+    	<a href="/links/new.html"><img id="floppy-links" src="https://file.garden/Z1rkYOKl12fQ7vD8/img/Illustration4%20copy%203.png" style="position:absolute; height: 150px; margin-top: 600px;image-rendering:pixelated;margin-left: -600px; z-index: 119;rotate:-1deg"></a>
+    	<a href="/home/new.html"><img id="floppy-home" src="https://file.garden/Z1rkYOKl12fQ7vD8/img/Illustration4%20copy%202.png" style="position:absolute; height: 150px; margin-top: 600px;image-rendering:pixelated;margin-left: -700px; z-index: 119;rotate:-3deg"></a>
+    	<a href="/about-me/new.html"><img id="floppy-abtme" src="https://file.garden/Z1rkYOKl12fQ7vD8/img/Illustration4.png" style="position:absolute; height: 150px; margin-top: 600px;image-rendering:pixelated;margin-left: -600px; z-index: 109;rotate:5deg"></a>
+    	<a href="/photos"><img id="floppy-photos" src="https://file.garden/Z1rkYOKl12fQ7vD8/img/Illustration4%20copy%204.png" style="position:absolute; height: 150px; margin-top: 600px;image-rendering:pixelated;margin-left: -600px; z-index: 109;rotate:-3deg"></a>
+    	<img id="floppy-back" onclick="floppybackclicked()" src="https://file.garden/Z1rkYOKl12fQ7vD8/img/Illustration5.png" style="position:absolute; height: 120px; margin-top: 600px;image-rendering:pixelated;margin-left: -300px; z-index: 109;rotate:-5deg">
+    	<div style="min-width: 210px; max-width:210px;min-height: 60px; max-height:60px; overflow-y:disabled;background-color: #1b3312; position: absolute; margin-left: 120px;margin-top: 153px; font-family:lcd">
+    		<p style="font-family: 'lcd-matrix',lcd-matrix-backup; margin-left: 6px; color: #3ce84b; margin-top: 6px;margin-bottom: 0px; font-size: 16px">UTC+07 | Hanoi, VN</p>
+    		<h3 style="margin-left: -1px; color: #3ce84b; margin-top: 5px"><span id="hr">69</span>:<span id="min">42</span>:<span id="sec">00</span> <span style="font-family: 'lcd-matrix',lcd-matrix-backup; margin-left: 2px; color: #3ce84b; margin-top: 1px;font-size: 12px; margin-bottom: 1px"><span id="weekday">Sun</span>,<span id="date">00</span> <span id="mo">Dec</span> <span id="yr">00</span></span></h3>
+    	</div>
+    	<div id="scriptExample" style="min-width: 220px; max-width:220px;min-height: 320px; max-height:320px; overflow-y: scroll; text-align: center;background-color: #a39c7c; position: absolute; margin-left: 120px;margin-top: 260px; font-family:lcd-matrix">
+    		<h2 style="margin: auto 20px auto 20px">Live example of script will appear here once selected!!</h2>
+    	</div>
+    	<div style="min-width: 637px; max-width:637px;min-height: 497px; max-height:497px; overflow-y:scroll;background-color: pink; position: absolute; margin-left: 497px;margin-top: 110px; font-family: ChicagoFLF">
+    			<div id="content" class="content" style="position: relative;z-index: 2;font-size: 12px;font-weight: normal;width: 600px;margin: 40px auto 0 10px;border: 1px solid #111;background: #ccc;box-shadow:1px 2px #111,inset 1px 1px 0px 0px #fff,inset -1px -1px 0px 0px #999;">
+				    <div class="control-box close-box" style="position: absolute;top: 3px;padding: 1px;background-color: #222;box-shadow:inset -1px -1px 0px 0px #fff,inset 1px 1px 0px 0px #888;left: 4px;"><a class="control-box-inner" style="display: block;        height: 12px;width: 12px;background-image:linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);border: 1px solid #222;box-shadow:inset 1px 1px 0px 0px #ccc,inset -1px -1px 0px 0px #888;text-indent: -99999em;"></a></div>			   
+				    <div class="control-box zoom-box" style="position: absolute;top: 3px;padding: 1px;background-color: #222;box-shadow:inset -1px -1px 0px 0px #fff,inset 1px 1px 0px 0px #888;right: 20px;"><div class="control-box-inner"><div class="zoom-box-inner" style="height: 12px;width: 12px;background-image:linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);border: 1px solid #222;box-shadow:inset 1px 1px 0px 0px #ccc,inset -1px -1px 0px 0px #888;text-indent: -99999em;display: block"></div></div></div>			    
+				    <div class="control-box windowshade-box" style="position: absolute;top: 3px;padding: 1px;background-color: #222;box-shadow:inset -1px -1px 0px 0px #fff,inset 1px 1px 0px 0px #888;right: 4px;"><div class="control-box-inner" style="display: block;        height: 12px;width: 12px;background-image:linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);border: 1px solid #222;box-shadow:inset 1px 1px 0px 0px #ccc,inset -1px -1px 0px 0px #888;text-indent: -99999em;"><div class="windowshade-box-inner" style="margin-top: 3px;height: 3px;border-top: 1px solid #000;border-bottom: 1px solid #000;"></div></div></div>			    
+				    <h1 class="title" style="width: 100%;text-align: center;font-size: inherit;font-weight: inherit;padding: 1px 0;background-size: 3px 2px;margin: 0 0 0 0;">About: Resources</h1>			    <div class="inner" style="margin: 2px 4px 4px 4px;border: 1px solid #111;background-color: #ddd;box-shadow:-1px -1px 0px 0px #999,1px 1px 0px 0px #fff,inset 1px 1px 0px 0px #fff,inset -1px -1px 0px 0px #999;">			    	<br>			      <ul style="list-style-type: none;margin: 2px 0 1.5em 0;padding: 0 0 0 2em;font-size: 12px;">
+						<li class="s" style="margin-right: 10px">Since the beginning of the internet, people have always been sharing around tips and advice to each other; Ask any programmer and they'll say most of their code is stolen from StackOverflow.</li>
+						<li style="margin-right: 10px">Having my friends start out web development (by my suggestion) with little to no knowlege made it clear to me how difficult and confusing it is for newbies to start out, so I'll be compiling a few helpful resources to lead them in the right way, as well as some scripts and code blocks (some made by me) to allow them to have certain features on their site without having to go through hours of pain (like I did :sob:).
+						<br>Thanks to the following people for helping me gather links: <a href="https://mei.nekoweb.org" target="_blank">mei</a></li>
+				      </ul>
+				    </div>
+				 </div>
+				 <div id="content" class="content" style="position: relative;z-index: 2;font-size: 12px;font-weight: normal;width: 600px;margin: 7px auto 0 10px;border: 1px solid #111;background: #ccc;box-shadow:1px 2px #111,inset 1px 1px 0px 0px #fff,inset -1px -1px 0px 0px #999;">
+				    <div class="control-box close-box" style="position: absolute;top: 3px;padding: 1px;background-color: #222;box-shadow:inset -1px -1px 0px 0px #fff,inset 1px 1px 0px 0px #888;left: 4px;"><a class="control-box-inner" style="display: block;        height: 12px;width: 12px;background-image:linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);border: 1px solid #222;box-shadow:inset 1px 1px 0px 0px #ccc,inset -1px -1px 0px 0px #888;text-indent: -99999em;"></a></div>			   
+				    <div class="control-box zoom-box" style="position: absolute;top: 3px;padding: 1px;background-color: #222;box-shadow:inset -1px -1px 0px 0px #fff,inset 1px 1px 0px 0px #888;right: 20px;"><div class="control-box-inner"><div class="zoom-box-inner" style="height: 12px;width: 12px;background-image:linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);border: 1px solid #222;box-shadow:inset 1px 1px 0px 0px #ccc,inset -1px -1px 0px 0px #888;text-indent: -99999em;display: block"></div></div></div>			    
+				    <div class="control-box windowshade-box" style="position: absolute;top: 3px;padding: 1px;background-color: #222;box-shadow:inset -1px -1px 0px 0px #fff,inset 1px 1px 0px 0px #888;right: 4px;"><div class="control-box-inner" style="display: block;        height: 12px;width: 12px;background-image:linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);border: 1px solid #222;box-shadow:inset 1px 1px 0px 0px #ccc,inset -1px -1px 0px 0px #888;text-indent: -99999em;"><div class="windowshade-box-inner" style="margin-top: 3px;height: 3px;border-top: 1px solid #000;border-bottom: 1px solid #000;"></div></div></div>			    
+				    <h1 class="title" style="width: 100%;text-align: center;font-size: inherit;font-weight: inherit;padding: 1px 0;background-size: 3px 2px;margin: 0 0 0 0;">List</h1>			    <div class="inner" style="margin: 2px 4px 4px 4px;border: 1px solid #111;background-color: #ddd;box-shadow:-1px -1px 0px 0px #999,1px 1px 0px 0px #fff,inset 1px 1px 0px 0px #fff,inset -1px -1px 0px 0px #999;">			    	<br>			      <ul style="list-style-type: none;margin: 2px 0 1.5em 0;padding: 0 0 0 2em;font-size: 12px;">
+						<li style="margin-right: 10px"><details><summary>Learning and reference materials</summary>
+						<ul>
+							<li>
+								W3Schools_: Great site that explains how to use HTML, CSS and JS. Has easily understandable documentation, live examples, and descriptions for each tag/element/function. <a href="https://w3schools.com" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open page
+												</button></a>
+							</li><li>
+								Sadgirl's HTML+CSS Guide_: Comprehensive guides for certain HTML/CSS features <a href="https://goblin-heart.net/sadgrl/learn/" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open page
+												</button></a>
+							</li><li>
+								Make your own site by Jake_: Guide on how to start making your own site from scratch <a href="https://jakechirak.com/howto/makeyourownwebsite/howtohome" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open page
+												</button></a>
+							</li><li>
+								Cheshire's Easy HTML/CSS Tutorial_: A simple introductory tutorial to HTML and CSS <a href="https://easyhtmlcss.com/" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open page
+												</button></a>
+							</li><li>
+								Minecrafter48's JavaScript-free webring tutorial_: A tutorial to make a webring without using JavaScript <a href="https://vivivi.leprd.space/webmastery/webring/" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open page
+												</button></a>
+							</li><li>
+								Mozilla Developer Network's HTML Resources_: Documentation for HTML/CSS/JS by the Mozilla company <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open page
+												</button></a>
+							</li><li>
+								Cave of Dragonfly Cave's HTML Guide_: A beginner's guide to HTML <a href="https://www.dragonflycave.com/html-guide" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open page
+												</button></a>
+							</li><li>
+								HTMHell_: Guide to fixing common HTML bad practices and mistakes <a href="https://www.htmhell.dev/" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open page
+												</button></a>
+							</li><li>
+								A Quick 'n' Dirty Guide to Making a Website_: A helpful starter guide to creating a website <a href="https://blog.itsnero.com/webguide" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open page
+												</button></a>
+							</li><li>
+								CSS Tricks_: A blog article-esque site that provides a lot of CSS effects and features <a href="https://css-tricks.com/" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open page
+												</button></a>
+							</li><li>
+								joosh's Nekoweb Domain Tutorial_: A guide to use custom domains with your Nekoweb site <a href="https://domain.joo.sh/" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open page
+												</button></a>
+							</li>
+							<li>
+								Holy Grail column layout tutorial_: A guide to laying out your site into headers and columns and have them work cross-platform <a href="https://matthewjamestaylor.com/holy-grail-layout" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open page
+												</button></a>
+							</li>
+						</ul></details></li><li style="margin-right: 10px"><details><summary>Effects, Styles and CSS</summary>
+						<ul>
+							<li>
+							<details><summary>Stylesheets</summary>
+							<li>
+								Retro-OS / Device-interfact inspired CSS styles: <br><a href="https://github.com/jdan/98.css" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Windows 98 - 98.css
+												</button></a><a href="https://botoxparty.github.io/XP.css/" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Windows XP - XP.css
+												</button></a><a href="https://khang-nd.github.io/7.css/" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Windows 7 - 7.css
+												</button></a><a href="https://github.com/kristopolous/BOOTSTRA.386" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    DOS - BOOTSTRA.386
+												</button></a><a href="https://github.com/micah5/PSone.css" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    PlayStation 1 - PSOne.css
+												</button></a><a href="https://github.com/nostalgic-css/NES.css" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    NES - NES.css
+												</button></a><a href="https://github.com/sakofchit/system.css" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Apple SystemOS (1984-1991) - System.css
+												</button></a><a href="https://github.com/npjg/new-dawn" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    macOS 8.1 - New Dawn
+												</button></a><a href="https://github.com/andersevenrud/retro-css-shell-demo" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Retro green terminal - AnderShell 3000
+												</button></a>
+											</li>
+										
+										<li>
+											Eggramen's CSS Testpages <a href="https://eggramen.neocities.org/code/css_testpages" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open page
+												</button></a>
+										</li>
+								</details>
+							<li>
+								<details><summary>Overlays, filters, and effects</summary>
+								<li>CRT Display <a href="https://oudkee.neocities.org/tutorials/tutcrt" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open page (Oudkee)
+												</button></a><a href="https://aleclownes.com/2017/02/01/crt-display.html" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open page (Aleclownes)
+												</button></a></li>
+												<li>
+													RV's free Javascript/DHTML effects:<br>
+													Free to use decoratory effects using JavaScript <a href="https://www.mf2fm.com/rv/" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open page
+												</button></a>
+												</li>
+								</details>
+							</li>
+						</ul></details>
+						<li style="margin-right: 10px"><details><summary>Scripts and features</summary>
+							<ul>
+								<li>
+									<details><summary>Live timezone clock</summary>
+									Creator: me<br>Description: As the name suggests, this is a JavaScript script that allows you to display the time in a particular timezone on your website. This should be accurate as long as the viewer's device's system time is correct. There might be a better way to do this, but <code>Date.UTC()</code> doesn't work for some reason, so I made this with a bunch of math and procrastination.<br><button class="command_button" 
+    style="margin-left: 30px
+    		height: 22px;
+           background-color: #dedede;
+           display: inline-block;
+           margin-bottom: 7px;
+           margin-left: 14px;
+           border-radius: 3px;
+           border: 1px solid #000;
+           box-shadow: inset -1px -1px 0px 0px #777,
+                       inset -2px -2px 0px 0px #aaa,
+                       inset 1px 1px 0px 0px #ddd,
+                       inset 2px 2px 0px 0px #fff;
+           font-family: ChicagoFLF;font-size: 10px"
+    onmouseover="buttonHover.call(this)"
+    onmousedown="buttonActive.call(this)"
+    onmouseup="buttonInactive.call(this)"
+    onclick="buttonClick('TimezoneClock')"
+    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+    Open generator
+</button></details>
+								<li>
+								<details><summary>Live music streaming status (Last.fm)</summary>
+								Creator: <a href="https://maxpixels.moe">max</a> / <a href="https://laura.nekoweb.org">laura</a><br>Description: "Using Last.fm's API, this widget tracks what song you are currently listening to and displays it on your site.
+								
+								"<br><a href="https://maxpixels.moe/resources/lastfm-widget/" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open page
+												</button></a><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onclick="buttonClick('Lastfm')"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open generator
+												</button></details>
+								</li>
+								<li>
+								<details><summary>Nekoweb site statistics</summary>
+								Creator: <a href="https://maxpixels.moe">max</a><br>Description: "Using the Nekoweb API, this script grabs data about your website, which include your site's: Creation Date, Last Update Date, Views, and Followers"<br><a href="https://maxpixels.moe/resources/nekoweb-stats/" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open page
+												</button></a><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onclick="buttonClick('Nekostats')"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open generator
+												</button></details>
+								<li>
+								<details><summary>Webring script (Onionring.js)</summary>
+								Creator: <a href="https://garlic.garden">Garlic Garden</a><br>Description: "onionring.js is the script that makes that widget work - it's just a few javascript files that help you create and manage a webring, even (or especially!) if you don't know anything about coding"<br><a href="https://garlic.garden/onionring/" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open page
+												</button></a></details>
+								</li><li>
+								<details><summary>Webring script (Ringfairy)</summary>
+								Creator: <a href="https://kersed.net">Kersed</a><br>Description: "This is a webring generator written in Rust. It's similar to a static site generator, but specialized for webrings.
+
+Unlike most webrings which rely on some kind of server-side code (e.g. PHP, JS) to redirect visitors, this approach uses HTML redirects.
+
+The static approach allows for simpler hosting requirements (it can be hosted on Neocities, GitHub Pages, etc) since it eliminates the need for server-side processing.
+
+Updating the webring will require you to regenerate the whole thing. This is quick & simple, and shouldn't need to be done frequently. But it is an extra step which conventional server-side systems might not have, unless you automate it, such as through GitHub Actions."<br><a href="https://github.com/k3rs3d/ringfairy/" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open page
+												</button></a></details></li>
+												<li>
+								<details><summary>june's super cool super easy webring template</summary>
+								Creator: <a href="https://juneish.neocities.org">june</a><br>Description: "do you want to make a webring? not know anything about javascript? well boy howdy are you in luck.<br>introducing: webstring.js! a super-simple alternative to garlic.garden's excellent onionring."<br><a href="https://juneish.neocities.org/offered/resources/?page=webstring" target="_blank"><button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 7px;
+												           margin-left: 14px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Open page
+												</button></a></details>
+								</li>
+												<li>
+												<details><summary>monsieur music player</summary>
+												Creators: <a href="https://adilene.net">adilene.net</a> & <a href="https://monsieurdoll.neocities.org">monsieurdoll</a><br>Description: A cute styled long-bar type music player<br><a href="https://monsieurdoll.neocities.org/monsieurmusicplayer" target="_blank"><button class="command_button" 
+																    style="margin-left: 30px
+																    		height: 22px;
+																           background-color: #dedede;
+																           display: inline-block;
+																           margin-bottom: 7px;
+																           margin-left: 14px;
+																           border-radius: 3px;
+																           border: 1px solid #000;
+																           box-shadow: inset -1px -1px 0px 0px #777,
+																                       inset -2px -2px 0px 0px #aaa,
+																                       inset 1px 1px 0px 0px #ddd,
+																                       inset 2px 2px 0px 0px #fff;
+																           font-family: ChicagoFLF;font-size: 10px"
+																    onmouseover="buttonHover.call(this)"
+																    onmousedown="buttonActive.call(this)"
+																    onmouseup="buttonInactive.call(this)"
+																    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+																    Open page
+																</button></a></details>
+												</li><li>
+												<details><summary>SCM Music Player</summary>
+												Creators: cshum, et al. (I'll list the others later, too lazy rn xd)<br>Description: A basic long-bar type music player<br><a href="https://www.scmplayer.net/" target="_blank"><button class="command_button" 
+																    style="margin-left: 30px
+																    		height: 22px;
+																           background-color: #dedede;
+																           display: inline-block;
+																           margin-bottom: 7px;
+																           margin-left: 14px;
+																           border-radius: 3px;
+																           border: 1px solid #000;
+																           box-shadow: inset -1px -1px 0px 0px #777,
+																                       inset -2px -2px 0px 0px #aaa,
+																                       inset 1px 1px 0px 0px #ddd,
+																                       inset 2px 2px 0px 0px #fff;
+																           font-family: ChicagoFLF;font-size: 10px"
+																    onmouseover="buttonHover.call(this)"
+																    onmousedown="buttonActive.call(this)"
+																    onmouseup="buttonInactive.call(this)"
+																    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+																    Open page
+																</button></a></details>
+												</li><li><details><summary>July's music player</summary>
+												Creator: <a href="https://july.lol">july</a><br>Description: A colapsible music player<br><a href="https://july.lol/musicplayer" target="_blank"><button class="command_button" 
+																    style="margin-left: 30px
+																    		height: 22px;
+																           background-color: #dedede;
+																           display: inline-block;
+																           margin-bottom: 7px;
+																           margin-left: 14px;
+																           border-radius: 3px;
+																           border: 1px solid #000;
+																           box-shadow: inset -1px -1px 0px 0px #777,
+																                       inset -2px -2px 0px 0px #aaa,
+																                       inset 1px 1px 0px 0px #ddd,
+																                       inset 2px 2px 0px 0px #fff;
+																           font-family: ChicagoFLF;font-size: 10px"
+																    onmouseover="buttonHover.call(this)"
+																    onmousedown="buttonActive.call(this)"
+																    onmouseup="buttonInactive.call(this)"
+																    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+																    Open page
+																</button></a></details>
+												</li>
+												<li>
+													<details><summary>YouTube Music Player</summary>
+												Creator: <a href="https://ryanfeigenbaum.com/author/ryan/">Ryan Feigenbaum</a><br>Description: A music player that plays music or videos from a YouTube playlist using YouTube's iframe API<br><a href="https://ryanfeigenbaum.com/music-player/" target="_blank"><button class="command_button" 
+																    style="margin-left: 30px
+																    		height: 22px;
+																           background-color: #dedede;
+																           display: inline-block;
+																           margin-bottom: 7px;
+																           margin-left: 14px;
+																           border-radius: 3px;
+																           border: 1px solid #000;
+																           box-shadow: inset -1px -1px 0px 0px #777,
+																                       inset -2px -2px 0px 0px #aaa,
+																                       inset 1px 1px 0px 0px #ddd,
+																                       inset 2px 2px 0px 0px #fff;
+																           font-family: ChicagoFLF;font-size: 10px"
+																    onmouseover="buttonHover.call(this)"
+																    onmousedown="buttonActive.call(this)"
+																    onmouseup="buttonInactive.call(this)"
+																    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+																    Open page
+																</button></a></details>
+													
+												</li>
+								
+								</details>
+								<details>
+									<summary>Graphics and icons</summary>
+									<ul>
+										<li>Graphics Dispensary <a href="https://graphic-dispensary.nekoweb.org/" target="_blank"><button class="command_button" 
+																    style="margin-left: 30px
+																    		height: 22px;
+																           background-color: #dedede;
+																           display: inline-block;
+																           margin-bottom: 7px;
+																           margin-left: 14px;
+																           border-radius: 3px;
+																           border: 1px solid #000;
+																           box-shadow: inset -1px -1px 0px 0px #777,
+																                       inset -2px -2px 0px 0px #aaa,
+																                       inset 1px 1px 0px 0px #ddd,
+																                       inset 2px 2px 0px 0px #fff;
+																           font-family: ChicagoFLF;font-size: 10px"
+																    onmouseover="buttonHover.call(this)"
+																    onmousedown="buttonActive.call(this)"
+																    onmouseup="buttonInactive.call(this)"
+																    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+																    Open page
+																</button></a></li>
+									</ul>
+									<ul>
+										<li>Identity buttons <a href="https://docs.google.com/spreadsheets/d/1Q6LqU2nnnU60ARfc4NPdPbpCMIMl6WSDP_NWomr5OB4/edit?gid=1004256205#gid=1004256205" target="_blank"><button class="command_button" 
+																    style="margin-left: 30px
+																    		height: 22px;
+																           background-color: #dedede;
+																           display: inline-block;
+																           margin-bottom: 7px;
+																           margin-left: 14px;
+																           border-radius: 3px;
+																           border: 1px solid #000;
+																           box-shadow: inset -1px -1px 0px 0px #777,
+																                       inset -2px -2px 0px 0px #aaa,
+																                       inset 1px 1px 0px 0px #ddd,
+																                       inset 2px 2px 0px 0px #fff;
+																           font-family: ChicagoFLF;font-size: 10px"
+																    onmouseover="buttonHover.call(this)"
+																    onmousedown="buttonActive.call(this)"
+																    onmouseup="buttonInactive.call(this)"
+																    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+																    Open page
+																</button></a></li>
+									</ul>
+								</details>
+								
+								
+							</ul>
+						</li>
+				      </ul>
+				    </div>
+				 </div>
+				 
+				 <div id="TimezoneClock" class="content" style="display:none;position: relative;z-index: 2;font-size: 12px;font-weight: normal;width: 600px;margin: 7px auto 0 10px;border: 1px solid #111;background: #ccc;box-shadow:1px 2px #111,inset 1px 1px 0px 0px #fff,inset -1px -1px 0px 0px #999;">
+				    <div class="control-box close-box" style="position: absolute;top: 3px;padding: 1px;background-color: #222;box-shadow:inset -1px -1px 0px 0px #fff,inset 1px 1px 0px 0px #888;left: 4px;"><a class="control-box-inner" style="display: block;        height: 12px;width: 12px;background-image:linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);border: 1px solid #222;box-shadow:inset 1px 1px 0px 0px #ccc,inset -1px -1px 0px 0px #888;text-indent: -99999em;"></a></div>			   
+				    <div class="control-box zoom-box" style="position: absolute;top: 3px;padding: 1px;background-color: #222;box-shadow:inset -1px -1px 0px 0px #fff,inset 1px 1px 0px 0px #888;right: 20px;"><div class="control-box-inner"><div class="zoom-box-inner" style="height: 12px;width: 12px;background-image:linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);border: 1px solid #222;box-shadow:inset 1px 1px 0px 0px #ccc,inset -1px -1px 0px 0px #888;text-indent: -99999em;display: block"></div></div></div>			    
+				    <div class="control-box windowshade-box" style="position: absolute;top: 3px;padding: 1px;background-color: #222;box-shadow:inset -1px -1px 0px 0px #fff,inset 1px 1px 0px 0px #888;right: 4px;"><div class="control-box-inner" style="display: block;        height: 12px;width: 12px;background-image:linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);border: 1px solid #222;box-shadow:inset 1px 1px 0px 0px #ccc,inset -1px -1px 0px 0px #888;text-indent: -99999em;"><div class="windowshade-box-inner" style="margin-top: 3px;height: 3px;border-top: 1px solid #000;border-bottom: 1px solid #000;"></div></div></div>			    
+				    <h1 class="title" style="width: 100%;text-align: center;font-size: inherit;font-weight: inherit;padding: 1px 0;background-size: 3px 2px;margin: 0 0 0 0;">JavaScript: TimeZone clock</h1>			    <div class="inner" style="margin: 2px 4px 4px 4px;border: 1px solid #111;background-color: #ddd;box-shadow:-1px -1px 0px 0px #999,1px 1px 0px 0px #fff,inset 1px 1px 0px 0px #fff,inset -1px -1px 0px 0px #999;">			    	<br>			      <ul style="list-style-type: none;margin: 2px 0 1.5em 0;padding: 0 0 0 2em;font-size: 12px;">
+						<h3>Timezone Clock</h3>
+						<p>This script works by retrieving the system time and timezone, and calculating the time of the desired timezone based on that. It will work accurately as long as the system time is correct and reports the correct UTC Offset code.</p>
+						<p>It works defining a variable with <code>new Date();</code> then converting that into a string by <code>datetime.toString();</code> which will return something like <code>Fri Dec 13 2024 08:13:54 GMT+0700 (Indochina Time)</code>, from which, it substrings the relevent parts (i.e., weekday, month, date, year, hour, second, UTC-/+, UTC hour offset, and UTC minute offset)</p>
+						<p>This script already accounts for leap years, as well as day, month, and year crossings when converting timezones. It does not use any APIs or libraries.</p>
+						<p>-----------------------------------------------------------------------------</p>
+						<h3>Setup:</h3>
+						<p>In your HTML file, enter elements with the id's as follow: <code>hr</code>,<code>min</code>,<code>sec</code>,<code>weekday</code>,<code>date</code>,<code>mo</code>, and <code>yr</code>. This will also be given below, so you can skip this step and just copy the code returned by the editor.</p>
+						<p>-----------------------------------------------------------------------------</p>
+						<h3>Generator:</h3>
+						Timezone code<span style="color:red">*</span>: UTC <select name="UTChemisphere" id="UTChemisphere">
+						  <option value="+">+</option>
+						  <option value="-">-</option>
+						</select>
+						<input type="number" id="UTCtimezoneCodeHr" name="quantity" maxlength="2" min="0" max="14" placeholder="hr" style="width: 40px">
+						<input type="number" id="UTCtimezoneCodeMin" name="quantity" maxlength="2" min="0" max="59" placeholder="min" style="width: 40px">
+						<p>Date format: <select id="timezoneDateFormat">
+						  <option value='<p><span id="weekday">Sun</span>,<span id="date">00</span>-<span id="mo">Dec</span>-<span id="yr">00</span></p>'>Weekday, DD-MM-YY</option>
+						  <option value='<p><span id="weekday">Sun</span>,<span id="yr">00</span>-<span id="mo">Dec</span>-<span id="date">00</span></p>'>Weekday, YY-MM-DD</option>
+						  <option value='<p><span id="weekday">Sun</span>,<span id="yr">00</span>-<span id="mo">Dec</span>-<span id="date">00</span></p>'>Weekday, MM-DD-YY</option>
+						  <option value='<p><span id="weekday">Sun</span>,<span id="date">00</span>-<span id="mo">Dec</span></p>'>Weekday, DD-MM</option>
+						  <option value='<p><span id="weekday">Sun</span>,<span id="mo">Dec</span></p>-<span id="date">00</span>'>Weekday, MM-DD</option>
+						  <option value='<p><span id="date">00</span>-<span id="mo">Dec</span>-<span id="yr">00</span></p>'>DD-MM-YY</option>
+						  <option value='<p><span id="yr">00</span>-<span id="mo">Dec</span>-<span id="date">00</span></p>'>YY-MM-DD</option>
+						  <option value='<p><span id="yr">00</span>-<span id="mo">Dec</span>-<span id="date">00</span></p>'>MM-DD-YY</option>
+						  <option value='<p><span id="date">00</span>-<span id="mo">Dec</span>'>DD-MM</option>
+						  <option value='<p><span id="mo">Dec</span>-<span id="date">00</span></p>'>MM-DD</option>
+						  <option value=''>Don't display date</option>
+						</select></p>
+						<p>Time format: <select id="timezoneTimeFormat">
+						  <option value='<p><span id="hr">69</span>:<span id="min">42</span>:<span id="sec">00</span></p>'>24-hour with seconds</option>
+						  <option value='<p><span id="hr">69</span>:<span id="min">42</span></p>'>24-hour without seconds</option>
+						  <option value=''>Don't display time</option>
+						</select></p>
+						<p>Location name (Optional): <input type="text" id="timezoneClockLocation" placeholder="Hanoi, VN"></p>
+						
+						<button class="command_button" 
+						    style="margin-left: 30px
+						    		height: 22px;
+						           background-color: #dedede;
+						           display: inline-block;
+						           margin-bottom: 7px;
+						           margin-left: 14px;
+						           border-radius: 3px;
+						           border: 1px solid #000;
+						           box-shadow: inset -1px -1px 0px 0px #777,
+						                       inset -2px -2px 0px 0px #aaa,
+						                       inset 1px 1px 0px 0px #ddd,
+						                       inset 2px 2px 0px 0px #fff;
+						           font-family: ChicagoFLF;font-size: 10px"
+						    onmouseover="buttonHover.call(this)"
+						    onmousedown="buttonActive.call(this)"
+						    onmouseup="buttonInactive.call(this)"
+						    onclick="timezoneClockUpdate()"
+						    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+						    Generate
+						</button>
+						<p style="font-size: 10px; color: red">*: Required</p>
+						<p>-----------------------------------------------------------------------------</p>
+						
+						<br><p>HTML:</p>
+						<textarea id="timezoneClockHtml" style="width: 550px; height: 250px">
+<!-- PLACE THE FOLLOWING CODE IN YOUR HTML FILE WHERE YOU WANT IT TO DISPLAY -->
+<!-- PLACE IT IN THE BODY; DO NOT PUT IT IN THE HEAD SECTION -->
+<!-- FEEL FREE TO STYLE IT AND MODIFY HOWEVER YOU WANT AS LONG AS YOU DON'T REMOVE THE id=""s -->
+
+<p>UTC+7 || Hanoi, VN</p>
+<p><span id="hr">69</span>:<span id="min">42</span>:<span id="sec">00</span></p>
+<p><span id="weekday">Sun</span>,<span id="date">00</span>-<span id="mo">Dec</span>-<span id="yr">00</span></p>
+						</textarea>
+						<br><p>JavaScript:</p>
+						<textarea id="timezoneClockJs" style="width: 550px; height: 800px">
+// PLACE THE FOLLOWING CODE EITHER IN A .js FILE THAT IS LINKED TO YOUR HTML FILE OR WITHIN A < script > tag
+
+function isDivisible(x, y){
+        if(x%y==0){
+            return true;
+        }else{
+            return false;
+        }
+    }
+
+    function isLeap(year){
+        if(isDivisible(year, 4) || isDivisible(year, 400)){
+            return true;
+        }else{
+            return false;
+        }
+    }
+
+    function updateTime() {
+        var hrOffset = 7;
+        var minOffset = 0;
+        var hemisphere = "+";
+        var dateTime_now = new Date();
+        var dateTime_now_utc_str = dateTime_now.toString();
+        let localtimezonehr = Number(dateTime_now_utc_str.substring(29,31));
+        let localtimezoneFullhr = Number(dateTime_now_utc_str.substring(28,31));
+        let localtimezonemin = Number(dateTime_now_utc_str.substring(31,33));
+        let localhemisphere = dateTime_now_utc_str.substring(28,29);
+
+
+        let timeYearFull = Number(dateTime_now_utc_str.substring(11,15));
+        let timeMon = dateTime_now_utc_str.substring(4,7);
+        let timeDay = Number(dateTime_now_utc_str.substring(8,10));
+        let timeWeekday = dateTime_now_utc_str.substring(0,3);
+        let timehr = Number(dateTime_now_utc_str.substring(16,18));
+        let timeMin = Number(dateTime_now_utc_str.substring(19,21));
+        let timeSec = Number(dateTime_now_utc_str.substring(22,24));
+
+        if(hemisphere == "-") {
+            hrOffset *= -1;
+            minOffset *= -1
+        }
+        if(minOffset+timeMin > 59){
+            timehr += 1;
+            timeMin += minOffset - 60;
+        }else if(minOffset + timeMin < 0){
+            timehr -= 1;
+            timeMin += minOffset + 60;
+        }
+
+        console.log(timeMon);
+        console.log(timeYearFull);
+
+        if((timehr + 24 - localtimezoneFullhr + hrOffset)%24 < 10){
+            document.getElementById("hr").innerHTML = "0" + String((timehr + 24 - localtimezoneFullhr + hrOffset)%24);
+        }else{
+            document.getElementById("hr").innerHTML = String((timehr + 24 - localtimezoneFullhr + hrOffset)%24);
+        }
+
+        const maxDaysReg = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+        const maxDaysLeap = [31, 29, 31, 30 ,31, 30, 31, 31, 30 ,31, 30 ,31];
+        const weekdays = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+        const months = ["Jan", "Feb", "Mar", "Apr", "Jun", "Jul", "Aug", "Sep", "Nov", "Dec"]
+
+        if((timehr + 24 - localtimezoneFullhr + hrOffset)%24 < 10){
+            document.getElementById("hr").innerHTML = "0" + String((timehr + 24 - localtimezoneFullhr + hrOffset)%24);
+        }else{
+            document.getElementById("hr").innerHTML = String((timehr + 24 - localtimezoneFullhr + hrOffset)%24);
+        }
+
+        if(timehr-localtimezoneFullhr+hrOffset < 0){
+            if(timeDay - 1 < 0){
+                if(!isLeap(timeYearFull)){
+                    document.getElementById("date").innerHTML = maxDaysReg[months.indexOf(timeMon) - 1];
+                }else{
+                    document.getElementById("date").innerHTML = maxDaysLeap[months.indexOf(timeMon) - 1];
+                }
+                document.getElementById("mo").innerHTML = months[months.indexOf(timeMon) - 1];
+            }else{
+                if(timeDay - 1 < 10){
+                    document.getElementById("date").innerHTML = "0" + String(timeDay - 1);
+                }
+                else{
+                    document.getElementById("date").innerHTML = String(timeDay - 1);
+                }
+            }
+            document.getElementById("weekday").innerHTML = weekdays[weekdays.indexOf(String(timeWeekday)) - 1];
+        }else if(timehr-localtimezoneFullhr+hrOffset > 24){
+            if(!isLeap(timeYearFull)){
+                if(timeDay + 1 > maxDaysReg[months.indexOf(String(timeMon))]){
+                    document.getElementById("mo").innerHTML = months[months.indexOf(timeMon) + 1];
+                    document.getElementById("date").innerHTML = "01";
+                }else{
+                    if(timeDay + 1 < 10){
+                        document.getElementById("date").innerHTML = "0" + String(timeDay + 1);
+                    }
+                    else{
+                        document.getElementById("date").innerHTML = String(timeDay + 1);
+                    }
+                }
+            }else{
+                if(timeDay + 1 > maxDaysLeap[months.indexOf(String(timeMon))]){
+                    document.getElementById("date").innerHTML = "01";
+                    document.getElementById("mo").innerHTML = months[months.indexOf(timeMon) + 1];
+                }else{
+                    if(timeDay + 1 < 10){
+                        document.getElementById("date").innerHTML = "0" + String(timeDay + 1);
+                    }
+                    else{
+                        document.getElementById("date").innerHTML = String(timeDay + 1);
+                    }
+                }
+            }
+            document.getElementById("weekday").innerHTML = weekdays[weekdays.indexOf(String(timeWeekday)) + 1];
+        }else{
+            if(timeDay < 10){
+                document.getElementById("date").innerHTML = "0" + String(timeDay);
+            }
+            else{
+                document.getElementById("date").innerHTML = String(timeDay);
+            }
+            document.getElementById("weekday").innerHTML = String(timeWeekday)
+            document.getElementById("mo").innerHTML = String(timeMon)
+        }
+
+        if(timehr-localtimezoneFullhr+hrOffset < 0 && timeMon == "Jan" && timeDay == 1){
+            document.getElementById("yr").innerHTML = String(timeYearFull - 1).slice(-2);
+        }else if(timehr-localtimezoneFullhr+hrOffset > 24 && timeMon == "Dec" && timeDay == 31){
+            document.getElementById("yr").innerHTML = String(timeYearFull + 1).slice(-2);
+        }else{
+            document.getElementById("yr").innerHTML = String(timeYearFull).slice(-2);
+        }
+
+
+
+
+        console.log(timehr);
+        console.log(localtimezonehr);
+        console.log(localtimezonemin);
+
+        if(localtimezonemin == 0){
+            document.getElementById("min").innerHTML = String(timeMin);
+            document.getElementById("sec").innerHTML = String(timeSec);
+            if(timeMin < 10){
+                document.getElementById("min").innerHTML = "0" + String(timeMin);
+
+            }
+            if(timeSec < 10){
+                document.getElementById("sec").innerHTML = "0" + String(timeSec);
+            }
+        }else if(localhemisphere == "+"){
+            document.getElementById("min").innerHTML = String((timeMin + 60 - localtimezonemin) % 60);
+            document.getElementById("sec").innerHTML = String(timeSec);
+            if((timeMin + 60 - localtimezonemin) % 60 < 10){
+                document.getElementById("min").innerHTML = "0" + String((timeMin + 60 - localtimezonemin) % 60);
+
+            }
+            if(timeSec < 10){
+                document.getElementById("sec").innerHTML = "0" + String(timeSec);
+            }
+        }
+    }
+    setInterval(updateTime, 1000);
+    updateTime();
+    var dateTime_now = new Date();
+    var dateTime_now_utc_str = dateTime_now.toString();
+    console.log(dateTime_now_utc_str);
+
+						</textarea>
+				      </ul>
+				    </div>
+				 </div>
+				 <div id="Lastfm" class="content" style="display:none;position: relative;z-index: 2;font-size: 12px;font-weight: normal;width: 600px;margin: 7px auto 0 10px;border: 1px solid #111;background: #ccc;box-shadow:1px 2px #111,inset 1px 1px 0px 0px #fff,inset -1px -1px 0px 0px #999;">
+				    <div class="control-box close-box" style="position: absolute;top: 3px;padding: 1px;background-color: #222;box-shadow:inset -1px -1px 0px 0px #fff,inset 1px 1px 0px 0px #888;left: 4px;"><a class="control-box-inner" style="display: block;        height: 12px;width: 12px;background-image:linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);border: 1px solid #222;box-shadow:inset 1px 1px 0px 0px #ccc,inset -1px -1px 0px 0px #888;text-indent: -99999em;"></a></div>			   
+				    <div class="control-box zoom-box" style="position: absolute;top: 3px;padding: 1px;background-color: #222;box-shadow:inset -1px -1px 0px 0px #fff,inset 1px 1px 0px 0px #888;right: 20px;"><div class="control-box-inner"><div class="zoom-box-inner" style="height: 12px;width: 12px;background-image:linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);border: 1px solid #222;box-shadow:inset 1px 1px 0px 0px #ccc,inset -1px -1px 0px 0px #888;text-indent: -99999em;display: block"></div></div></div>			    
+				    <div class="control-box windowshade-box" style="position: absolute;top: 3px;padding: 1px;background-color: #222;box-shadow:inset -1px -1px 0px 0px #fff,inset 1px 1px 0px 0px #888;right: 4px;"><div class="control-box-inner" style="display: block;        height: 12px;width: 12px;background-image:linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);border: 1px solid #222;box-shadow:inset 1px 1px 0px 0px #ccc,inset -1px -1px 0px 0px #888;text-indent: -99999em;"><div class="windowshade-box-inner" style="margin-top: 3px;height: 3px;border-top: 1px solid #000;border-bottom: 1px solid #000;"></div></div></div>			    
+				    <h1 class="title" style="width: 100%;text-align: center;font-size: inherit;font-weight: inherit;padding: 1px 0;background-size: 3px 2px;margin: 0 0 0 0;">JavaScript: Live music streaming status</h1>			    <div class="inner" style="margin: 2px 4px 4px 4px;border: 1px solid #111;background-color: #ddd;box-shadow:-1px -1px 0px 0px #999,1px 1px 0px 0px #fff,inset 1px 1px 0px 0px #fff,inset -1px -1px 0px 0px #999;">			    	<br>			      <ul style="list-style-type: none;margin: 2px 0 1.5em 0;padding: 0 0 0 2em;font-size: 12px;">
+						<h3>Live music streaming status (Last.fm API)</h3>
+						<h4>Creators: <a href="https://maxpixels.moe/resources/lastfm-widget/">max</a> & <a href="https://laura.nekoweb.org">laura</a></h4>
+						<p>This script is not made by me! It's made by max and laura!! It's filed under the MIT license.</p>
+						<p>"Using Last.fm's API, this widget tracks what song you are currently listening to and displays it on your site." If you have a <a href="https://last.fm">last.fm</a> account that's linked to a music streaming service, this widget should work to display what music you're listening to to your site's viewers.</p>
+						<br><p>Compatible services: Spotify, Deezer, Tidal, YouTube Music [*], SoundCloud [*], Pandora [*], Bandcamp [*], Mixcloud [*], Hype Machine, 8tracks</p>
+						<p style="font-size: 10px; font-color: #dddddd">[*]: Requires 3rd party web extensions; doesn't work with their mobile app if they have one.</p>
+						<p>-----------------------------------------------------------------------------</p>
+						<h3>Setup:</h3>
+						<p>1. Create an account on <a href="https://last.fm">last.fm</a></p>
+						<p>2. Link your music streaming service account to your Last.fm account with the instructions provided on <a href="https://www.last.fm/about/trackmymusic#tidal">this page</a></p>
+						<p>3. Add an element with the id <code>listening</code> to your HTML (This step is already covered below so you can skip it if you use the generator).</p>
+						<p>-----------------------------------------------------------------------------</p>
+						<h3>Generator:</h3>
+						Last.fm username<span style="color:red">*</span>: 
+						<input type="text" id="lastFMusername" placeholder="astracelestine"><br>
+						Update data every <select id="LastfmUpdateEvery">
+						  <option value="5000">5 sec</option>
+						  <option value="10000" selected="selected">10 sec</option>
+						  <option value="20000">20 sec</option>
+						  <option value="30000">30 sec</option>
+						  <option value="60000">1 min</option>
+						  <option value="120000">2 min</option>
+						  <option value="180000">3 min</option>
+						  <option value="300000">5 min</option>
+						</select><br>
+						Format: <select id="LastfmFormat">
+						  <option value="<img src='${json.track.image[1]['#text']}'><div id='trackInfo'><h3 id='trackName'>${json.track.name}</h3><p id='artistName'>${json.track.artist['#text']}</p></div>">Track name, Artist, and Album cover separate</option>
+						  <option value="<img src='${json.track.image[1]['#text']}'><div id='trackInfo'><span id='trackName'>${json.track.name}</span> - <span id='artistName'>${json.track.artist['#text']}</span></div>">"Track name - Artist", Album cover</option>
+						  <option value="<img src='${json.track.image[1]['#text']}'><div id='trackInfo'><span id='artistName'>${json.track.artist['#text']}</span> - <span id='trackName'>${json.track.name}</span></div>">"Artist - Track name", Album cover</option>
+						  <option value="<div id='trackInfo'><h3 id='trackName'>${json.track.name}</h3><p id='artistName'>${json.track.artist['#text']}</p></div>">Track name, Artist separate</option>
+						  <option value="<div id='trackInfo'><span id='trackName'>${json.track.name}</span> - <span id='artistName'>${json.track.artist['#text']}</span></div>">"Track name - Artist"</option>
+						  <option value="<div id='trackInfo'><span id='artistName'>${json.track.artist['#text']}</span> - <span id='trackName'>${json.track.name}</span></div>">"Artist - Track name"</option>
+						  <option value="<div id='trackInfo'><span id='trackName'>${json.track.name}</span></div>">Track name only</option>
+						</select><br>
+						Text/code displayed when not listening:<br>
+						<textarea type="text" id="notListeningText" style="width: 350px; height: 80px" placeholder="<p>Currently offline!</p>"></textarea><br>
+						<button class="command_button" 
+						    style="margin-left: 30px
+						    		height: 22px;
+						           background-color: #dedede;
+						           display: inline-block;
+						           margin-bottom: 7px;
+						           margin-left: 14px;
+						           border-radius: 3px;
+						           border: 1px solid #000;
+						           box-shadow: inset -1px -1px 0px 0px #777,
+						                       inset -2px -2px 0px 0px #aaa,
+						                       inset 1px 1px 0px 0px #ddd,
+						                       inset 2px 2px 0px 0px #fff;
+						           font-family: ChicagoFLF;font-size: 10px"
+						    onmouseover="buttonHover.call(this)"
+						    onmousedown="buttonActive.call(this)"
+						    onmouseup="buttonInactive.call(this)"
+						    onclick="LastfmUpdate();"
+						    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+						    Generate
+						</button>
+						<p style="font-size: 10px; color: red">*: Required</p>
+						<p>-----------------------------------------------------------------------------</p>
+						<br><p>HTML:</p>
+						<textarea id="LastfmHtml" style="width: 550px; height: 250px">
+<!-- PLACE THE FOLLOWING CODE IN YOUR HTML FILE WHERE YOU WANT IT TO DISPLAY -->
+<!-- PLACE IT IN THE BODY; DO NOT PUT IT IN THE HEAD SECTION -->
+<!-- STYLE IT AND MODIFY HOWEVER YOU WANT AS LONG AS YOU DON'T REMOVE THE id=""s -->
+
+<!-- FOR THIS, IF YOU WANT TO STYLE THE INDIVIDUAL ELEMENTS, YOU'LL HAVE TO DO SO WITHIN THE "document.getElementById("listening"){" SECTION OF THE JS CODE -->
+
+<span id="listening"></span>
+						</textarea>
+						<br><p>JavaScript:</p>
+						<textarea id="LastfmJs" style="width: 550px; height: 800px">
+// PLACE THE FOLLOWING CODE EITHER IN A .js FILE THAT IS LINKED TO YOUR HTML FILE OR WITHIN A < script > tag
+
+// MIT License
+// 
+// Copyright (c) 2024 maxpixels/max.nekoweb.org
+// 
+// Permission is hereby granted, free of charge, to any person obtaining a copy
+// of this software and associated documentation files (the "Software"), to deal
+// in the Software without restriction, including without limitation the rights
+// to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+// copies of the Software, and to permit persons to whom the Software is
+// furnished to do so, subject to the following conditions:
+// 
+// The above copyright notice and this permission notice shall be included in all
+// copies or substantial portions of the Software.
+// 
+// THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+// IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+// FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+// AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+// LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+// OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+// SOFTWARE.
+
+const USERNAME = "";
+const BASE_URL = `https://lastfm-last-played.biancarosa.com.br/${USERNAME}/latest-song`;
+
+const getTrack = async () => {
+    const request = await fetch(BASE_URL);
+    const json = await request.json();
+    let status
+
+    let isPlaying = json.track['@attr']?.nowplaying || false;
+
+    if(!isPlaying) {
+        // Trigger if a song isn't playing
+        return;
+    } else {
+        // Trigger if a song is playing
+    }
+
+    // Values:
+    // COVER IMAGE: json.track.image[1]['#text']
+    // TITLE: json.track.name
+    // ARTIST: json.track.artist['#text']
+
+    document.getElementById("listening").innerHTML = `
+    <img src="${json.track.image[1]['#text']}">
+    <div id="trackInfo">
+    <h3 id="trackName">${json.track.name}</h3>
+    <p id="artistName">${json.track.artist['#text']}</p>
+    </div>
+    `
+};
+
+getTrack();
+setInterval(() => { getTrack(); }, 10000);
+						</textarea>
+				      </ul>
+				    </div>
+				 </div>
+				 <div id="Nekostats" class="content" style="display:none;position: relative;z-index: 2;font-size: 12px;font-weight: normal;width: 600px;margin: 7px auto 0 10px;border: 1px solid #111;background: #ccc;box-shadow:1px 2px #111,inset 1px 1px 0px 0px #fff,inset -1px -1px 0px 0px #999;">
+				    <div class="control-box close-box" style="position: absolute;top: 3px;padding: 1px;background-color: #222;box-shadow:inset -1px -1px 0px 0px #fff,inset 1px 1px 0px 0px #888;left: 4px;"><a class="control-box-inner" style="display: block;        height: 12px;width: 12px;background-image:linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);border: 1px solid #222;box-shadow:inset 1px 1px 0px 0px #ccc,inset -1px -1px 0px 0px #888;text-indent: -99999em;"></a></div>			   
+				    <div class="control-box zoom-box" style="position: absolute;top: 3px;padding: 1px;background-color: #222;box-shadow:inset -1px -1px 0px 0px #fff,inset 1px 1px 0px 0px #888;right: 20px;"><div class="control-box-inner"><div class="zoom-box-inner" style="height: 12px;width: 12px;background-image:linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);border: 1px solid #222;box-shadow:inset 1px 1px 0px 0px #ccc,inset -1px -1px 0px 0px #888;text-indent: -99999em;display: block"></div></div></div>			    
+				    <div class="control-box windowshade-box" style="position: absolute;top: 3px;padding: 1px;background-color: #222;box-shadow:inset -1px -1px 0px 0px #fff,inset 1px 1px 0px 0px #888;right: 4px;"><div class="control-box-inner" style="display: block;        height: 12px;width: 12px;background-image:linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);border: 1px solid #222;box-shadow:inset 1px 1px 0px 0px #ccc,inset -1px -1px 0px 0px #888;text-indent: -99999em;"><div class="windowshade-box-inner" style="margin-top: 3px;height: 3px;border-top: 1px solid #000;border-bottom: 1px solid #000;"></div></div></div>			    
+				    <h1 class="title" style="width: 100%;text-align: center;font-size: inherit;font-weight: inherit;padding: 1px 0;background-size: 3px 2px;margin: 0 0 0 0;">JavaScript: Nekoweb site statistics</h1>			    <div class="inner" style="margin: 2px 4px 4px 4px;border: 1px solid #111;background-color: #ddd;box-shadow:-1px -1px 0px 0px #999,1px 1px 0px 0px #fff,inset 1px 1px 0px 0px #fff,inset -1px -1px 0px 0px #999;">			    	<br>			      <ul style="list-style-type: none;margin: 2px 0 1.5em 0;padding: 0 0 0 2em;font-size: 12px;">
+						<h3>Nekoweb site statistics</h3>
+						<h4>Creator: <a href="https://maxpixels.moe/resources/nekoweb-stats/">max</a></h4>
+						<p>This script is not made by me! It's made by max!! It's filed under the MIT license.</p>
+						<p>"Using the Nekoweb API, this script grabs data about your website, which include your site's: Creation Date, Last Update Date, Views, and Followers"</p>
+						<p>-----------------------------------------------------------------------------</p>
+						<h3>Setup:</h3>
+						<p>1. (Obviously) you need to create a <a href="https://nekoweb.org">nekoweb.org</a> account and website. This script will use your nekoweb / nekoweb site username</p>
+						<p>2. In your HTML file, create elements with the ids <code>created</code>, <code>updated</code>, <code>visitors</code>, and <code>followers</code>. This will also be covered below so if you're using the generator, you don't have to worry about this.</p>
+						<p>-----------------------------------------------------------------------------</p>
+						<h3>Generator:</h3>
+						Nekoweb username<span style="color:red">*</span>: 
+						<input type="text" id="nekowebUsername" placeholder="astracelestine"><br>
+						Text/code displayed when unable to retrieve data:<br>
+						<textarea type="text" id="NekostatsError" style="width: 350px; height: 80px" placeholder="<p>Unable to retrieve data</p>"></textarea><br>
+						<button class="command_button" 
+						    style="margin-left: 30px
+						    		height: 22px;
+						           background-color: #dedede;
+						           display: inline-block;
+						           margin-bottom: 7px;
+						           margin-left: 14px;
+						           border-radius: 3px;
+						           border: 1px solid #000;
+						           box-shadow: inset -1px -1px 0px 0px #777,
+						                       inset -2px -2px 0px 0px #aaa,
+						                       inset 1px 1px 0px 0px #ddd,
+						                       inset 2px 2px 0px 0px #fff;
+						           font-family: ChicagoFLF;font-size: 10px"
+						    onmouseover="buttonHover.call(this)"
+						    onmousedown="buttonActive.call(this)"
+						    onmouseup="buttonInactive.call(this)"
+						    onclick="NekostatsUpdate()"
+						    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+						    Generate
+						</button>
+						<p style="font-size: 10px; color: red">*: Required</p>
+						<p>-----------------------------------------------------------------------------</p>
+						<br><p>HTML:</p>
+						<textarea id="NekostatsHtml" style="width: 550px; height: 250px">
+<!-- PLACE THE FOLLOWING CODE IN YOUR HTML FILE WHERE YOU WANT IT TO DISPLAY -->
+<!-- PLACE IT IN THE BODY; DO NOT PUT IT IN THE HEAD SECTION -->
+<!-- STYLE IT AND MODIFY HOWEVER YOU WANT AS LONG AS YOU DON'T REMOVE THE id=""s -->
+
+<!-- FOR THIS, IF YOU WANT TO STYLE THE LABELS, YOU'LL HAVE TO DO SO WITHIN THE "document.getElementById(...){" SECTION OF THE JS CODE OR STYLE <em> TAGS-->
+
+<p id="created"></p>
+<p id="updated"></p>
+<p id="visitors"></p>
+<p id="followers"></p>
+						</textarea>
+						<br><p>JavaScript:</p>
+						<textarea id="NekostatsJs" style="width: 550px; height: 800px">
+// PLACE THE FOLLOWING CODE EITHER IN A .js FILE THAT IS LINKED TO YOUR HTML FILE OR WITHIN A < script > tag
+
+// MIT License
+// 
+// Copyright (c) 2024 maxpixels/max.nekoweb.org
+// 
+// Permission is hereby granted, free of charge, to any person obtaining a copy
+// of this software and associated documentation files (the "Software"), to deal
+// in the Software without restriction, including without limitation the rights
+// to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+// copies of the Software, and to permit persons to whom the Software is
+// furnished to do so, subject to the following conditions:
+// 
+// The above copyright notice and this permission notice shall be included in all
+// copies or substantial portions of the Software.
+// 
+// THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+// IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+// FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+// AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+// LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+// OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+// SOFTWARE.
+
+let username = "";
+
+(async () => {
+  try {
+    const request = await fetch(`https://nekoweb.org/api/site/info/${username}`,);
+    const json = await request.json();
+
+    const updated = new Date(json.updated_at).toLocaleDateString(); // Formats Last Updated text
+    const created = new Date(json.created_at).toLocaleDateString(); // Formats Creation Date text
+
+    if (document.getElementById("created")) document.getElementById("created").innerHTML = `<em>Created</em>: ${created}`;
+    if (document.getElementById("updated")) document.getElementById("updated").innerHTML = `<em>Updated</em>: ${updated}`;
+    if (document.getElementById("visitors")) document.getElementById("visitors").innerHTML = `<em>Visits</em>: ${json.views}`;
+    if (document.getElementById("followers")) document.getElementById("followers").innerHTML = `<em>Followers</em>: ${json.followers}`;
+  } catch (error) {
+    console.error(error);
+    
+  }
+})();
+						</textarea>
+						
+				      </ul>
+				    </div>
+				 </div>
+				 <script>
+				 	function NekostatsUpdate(){
+				 		document.getElementById("NekostatsJs").value = `
+				 		// PLACE THE FOLLOWING CODE EITHER IN A .js FILE THAT IS LINKED TO YOUR HTML FILE OR WITHIN A < script > tag
+
+// MIT License
+// 
+// Copyright (c) 2024 maxpixels/max.nekoweb.org
+// 
+// Permission is hereby granted, free of charge, to any person obtaining a copy
+// of this software and associated documentation files (the "Software"), to deal
+// in the Software without restriction, including without limitation the rights
+// to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+// copies of the Software, and to permit persons to whom the Software is
+// furnished to do so, subject to the following conditions:
+// 
+// The above copyright notice and this permission notice shall be included in all
+// copies or substantial portions of the Software.
+// 
+// THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+// IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+// FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+// AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+// LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+// OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+// SOFTWARE.
+
+let username = "${document.getElementById("nekowebUsername").value}";
+
+(async () => {
+  try {
+    const request = await fetch(\`https://nekoweb.org/api/site/info/\${username}\`,);
+    const json = await request.json();
+
+    const updated = new Date(json.updated_at).toLocaleDateString(); // Formats Last Updated text
+    const created = new Date(json.created_at).toLocaleDateString(); // Formats Creation Date text
+
+    if (document.getElementById("created")) document.getElementById("created").innerHTML = \`<em>Created</em>: \${created}\`;
+    if (document.getElementById("updated")) document.getElementById("updated").innerHTML = \`<em>Updated</em>: \${updated}\`;
+    if (document.getElementById("visitors")) document.getElementById("visitors").innerHTML = \`<em>Visits</em>: \${json.views}\`;
+    if (document.getElementById("followers")) document.getElementById("followers").innerHTML = \`<em>Followers</em>: \${json.followers}\`;
+  } catch (error) {
+    console.error(error);
+    ${document.getElementById("NekostatsError").value}
+  }
+})();
+						
+				 		`
+				 	}
+				 </script>
+    	</div>
+    	
+    	
+    	
+    	
+    	<img src="https://file.garden/Z1rkYOKl12fQ7vD8/img/Illustration2.png" style="position:absolute; height: 900px; margin-bottom:-10px;image-rendering:pixelated;pointer-events:none; z-index: 99">
+        <img src="https://file.garden/Z1rkYOKl12fQ7vD8/img/Screenshot%202024-12-06%20at%2021.02.28.png" style="position:absolute; height: 900px; margin-bottom:-10px;image-rendering:pixelated;pointer-events:none;margin-left: 360px; z-index: 99">
+        <div class="crt" id="macDisplay" style=""></div>
+        <table onclick="floppyholderclicked()" id="floppyholder" style="width: 400px; z-index: 105;height: 300px; z-index:101; position: absolute; left: 10px;margin-top: 600px; cursor: crosshair"></table>
+        
+        
+        <script>
+	        
+				
+
+        	function isDivisible(x, y){
+        		if(x%y==0){
+        			return true;
+        		}else{
+        			return false;
+        		}
+        	}
+        	
+        	function isLeap(year){
+        		if(isDivisible(year, 4) || isDivisible(year, 400)){
+        			return true;
+        		}else{
+        			return false;
+        		}
+        	}
+        	
+	      	function updateTime() {
+	      		var dateTime_now = new Date();
+				var dateTime_now_utc_str = dateTime_now.toString();
+				let localtimezonehr = Number(dateTime_now_utc_str.substring(29,31));
+				let localtimezoneFullhr = Number(dateTime_now_utc_str.substring(28,31));
+				let localtimezonemin = Number(dateTime_now_utc_str.substring(31,33));
+				let localhemisphere = dateTime_now_utc_str.substring(28,29);
+				
+				
+				let timeYearFull = Number(dateTime_now_utc_str.substring(11,15));
+				let timeMon = dateTime_now_utc_str.substring(4,7);
+				let timeDay = Number(dateTime_now_utc_str.substring(8,10));
+				let timeWeekday = dateTime_now_utc_str.substring(0,3);
+				let timehr = Number(dateTime_now_utc_str.substring(16,18));
+				let timeMin = Number(dateTime_now_utc_str.substring(19,21));
+				let timeSec = Number(dateTime_now_utc_str.substring(22,24));
+				
+				console.log(timeMon);
+				console.log(timeYearFull);
+				
+				const maxDaysReg = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+				const macDaysLeap = [31, 29, 31, 30 ,31, 30, 31, 31, 30 ,31, 30 ,31];
+				const weekdays = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+				const months = ["Jan", "Feb", "Mar", "Apr", "Jun", "Jul", "Aug", "Sep", "Nov", "Dec"]
+				
+				if((timehr + 24 - localtimezoneFullhr + 7)%24 < 10){
+					document.getElementById("hr").innerHTML = "0" + String((timehr + 24 - localtimezoneFullhr + 7)%24);
+				}else{
+					document.getElementById("hr").innerHTML = String((timehr + 24 - localtimezoneFullhr + 7)%24);
+				}
+				
+				if(timehr-localtimezoneFullhr+7 < 0){
+					if(timeDay - 1 < 0){
+						if(!isLeap(timeYearFull)){
+							document.getElementById("date").innerHTML = maxDaysReg[months.indexOf(timeMon) - 1];
+						}else{
+							document.getElementById("date").innerHTML = maxDaysLeap[months.indexOf(timeMon) - 1];
+						}
+						document.getElementById("mo").innerHTML = months[months.indexOf(timeMon) - 1];
+					}else{
+						if(timeDay - 1 < 10){
+							document.getElementById("date").innerHTML = "0" + String(timeDay - 1);
+						}
+						else{
+							document.getElementById("date").innerHTML = String(timeDay - 1);
+						}
+					}
+					document.getElementById("weekday").innerHTML = weekdays[weekdays.indexOf(String(timeWeekday)) - 1];
+				}else if(timehr-localtimezoneFullhr+7 > 24){
+					if(!isLeap(timeYearFull)){	
+						if(timeDay + 1 > maxDaysReg[months.indexOf(String(timeMon))]){
+							document.getElementById("mo").innerHTML = months[months.indexOf(timeMon) + 1];
+							document.getElementById("date").innerHTML = "01";
+						}else{
+							if(timeDay + 1 < 10){
+								document.getElementById("date").innerHTML = "0" + String(timeDay + 1);
+								}
+								else{
+									document.getElementById("date").innerHTML = String(timeDay + 1);
+								}
+						}
+					}else{
+						if(timeDay + 1 > maxDaysLeap[months.indexOf(String(timeMon))]){
+							document.getElementById("date").innerHTML = "01";
+							document.getElementById("mo").innerHTML = months[months.indexOf(timeMon) + 1];
+						}else{
+							if(timeDay + 1 < 10){
+								document.getElementById("date").innerHTML = "0" + String(timeDay + 1);
+								}
+								else{
+									document.getElementById("date").innerHTML = String(timeDay + 1);
+								}
+						}
+					}
+					document.getElementById("weekday").innerHTML = weekdays[weekdays.indexOf(String(timeWeekday)) + 1];
+				}else{
+					if(timeDay < 10){
+						document.getElementById("date").innerHTML = "0" + String(timeDay);
+					}
+					else{
+						document.getElementById("date").innerHTML = String(timeDay);
+					}
+					document.getElementById("weekday").innerHTML = String(timeWeekday)
+					document.getElementById("mo").innerHTML = String(timeMon)
+				}
+				
+				if(timehr-localtimezoneFullhr+7 < 0 && timeMon == "Jan" && timeDay == 1){
+					document.getElementById("yr").innerHTML = String(timeYearFull - 1).slice(-2);
+				}else if(timehr-localtimezoneFullhr+7 > 24 && timeMon == "Dec" && timeDay == 31){
+					document.getElementById("yr").innerHTML = String(timeYearFull + 1).slice(-2);
+				}else{
+					document.getElementById("yr").innerHTML = String(timeYearFull).slice(-2);
+				}
+				
+				
+				
+				
+				console.log(timehr);
+				console.log(localtimezonehr);
+				console.log(localtimezonemin);
+				
+				if(localtimezonemin == 0){
+					document.getElementById("min").innerHTML = String(timeMin);
+					document.getElementById("sec").innerHTML = String(timeSec);
+					if(timeMin < 10){
+						document.getElementById("min").innerHTML = "0" + String(timeMin);
+						
+					}
+					if(timeSec < 10){
+						document.getElementById("sec").innerHTML = "0" + String(timeSec);
+					}
+				}else if(localhemisphere == "+"){
+					document.getElementById("min").innerHTML = String((timeMin + 60 - localtimezonemin) % 60);
+					document.getElementById("sec").innerHTML = String(timeSec);
+					if((timeMin + 60 - localtimezonemin) % 60 < 10){
+						document.getElementById("min").innerHTML = "0" + String((timeMin + 60 - localtimezonemin) % 60);
+						
+					}
+					if(timeSec < 10){
+						document.getElementById("sec").innerHTML = "0" + String(timeSec);
+					}
+				}
+			}
+			setInterval(updateTime, 1000);
+			updateTime();
+			var dateTime_now = new Date();
+			var dateTime_now_utc_str = dateTime_now.toString();
+			console.log(dateTime_now_utc_str);
+			
+			
+			//RADIO
+			const USERNAME = "astracelestine"; // Put your LastFM username here
+			const BASE_URL = `https://lastfm-last-played.biancarosa.com.br/${USERNAME}/latest-song`;
+			
+			const getTrack = async () => {
+			    const request = await fetch(BASE_URL);
+			    const json = await request.json();
+			    let status
+			
+			    let isPlaying = json.track['@attr']?.nowplaying || false;
+			
+			    if(!isPlaying) {
+			        document.getElementById("listening").innerHTML = `<p style="font-size:12px; margin-bottom: 1px; margin-top: 1px; margin-right: 0px; margin-left: 0px">DAB: No signal</p>`
+			        return;
+			    } else {
+			        // Trigger if a song is playing
+			    }
+			
+			    // Values:
+			    // COVER IMAGE: json.track.image[1]['#text']
+			    // TITLE: json.track.name
+			    // ARTIST: json.track.artist['#text']
+			
+			    document.getElementById("listening").innerHTML = `
+			    <div id="trackInfo">
+			   	<p style="font-size: 9px; margin-bottom: 1px; margin-top: 1px; margin-right: 0px; margin-left: 0px">Astra is listening to</p>
+			    <marquee style="height:20px; margin-top: 1px"><p id="trackName" style="margin-top: 0px;font-family:lcd-matrix, lcd-matrix-backup;">${json.track.name} - ${json.track.artist['#text']}</p></marquee>
+			    </div>
+			    `
+			};
+			
+			getTrack();
+			setInterval(() => { getTrack(); }, 10000);
+			
+			
+			//Stats
+			
+			let username = "astracelestine"; // <<<--- Insert your username here!
+			
+			(async () => {
+			  try {
+			    const request = await fetch(`https://nekoweb.org/api/site/info/${username}`,);
+			    const json = await request.json();
+			
+			    const updated = new Date(json.updated_at).toLocaleDateString("en-GB"); // Formats Last Updated text
+			    const created = new Date(json.created_at).toLocaleDateString("en-GB"); // Formats Creation Date text
+			
+			    if (document.getElementById("created")) document.getElementById("created").innerHTML = `<mark style="background-color: #302f28;color:#a39c7c">Created</mark>: ${created}`;
+			    if (document.getElementById("updated")) document.getElementById("updated").innerHTML = `<mark style="background-color: #302f28;color:#a39c7c">Updated</mark>: ${updated}`;
+			    if (document.getElementById("visitors")) document.getElementById("visitors").innerHTML = `<mark style="background-color: #302f28;color:#a39c7c">Visits</mark>: ${json.views}`;
+			    if (document.getElementById("followers")) document.getElementById("followers").innerHTML = `<mark style="background-color: #302f28;color:#a39c7c">Followers</mark>: ${json.followers}`;
+			  } catch (error) {
+			    console.error(error);
+			    // If you wish to insert some fallback here, you may do so!
+			  }
+			})();
+			
+			
+			//NAVMENU
+			let interval1;
+			let interval2;
+			
+			
+			async function floppyholderclicked(){
+				document.getElementById("floppyholder").style.display = "none";
+				document.getElementById("floppy-abtme").style.marginLeft = "-550px";
+			    document.getElementById("floppy-back").style.marginLeft = "-300px";
+			    document.getElementById("floppy-home").style.marginLeft = "-800px";
+			    document.getElementById("floppy-links").style.marginLeft = "-675px";
+			    document.getElementById("floppy-photos").style.marginLeft = "-425px";
+				let incr = 40;
+				let leftie1 = parseInt(document.getElementById("floppy-back").style.marginLeft || 0, 10);
+				let leftie2 = parseInt(document.getElementById("floppy-home").style.marginLeft || 0, 10);
+				let leftie = parseInt(document.getElementById("floppy-abtme").style.marginLeft || 0, 10);
+				let leftie3 = parseInt(document.getElementById("floppy-links").style.marginLeft || 0, 10);
+				let leftie4 = parseInt(document.getElementById("floppy-photos").style.marginLeft || 0, 10);
+				interval1 = setInterval(() => {
+					leftie += incr;
+					leftie1 += incr;
+					leftie2 += incr;
+					leftie3 += incr;
+					leftie4 += incr;
+					incr -= 1;
+					document.getElementById("floppy-abtme").style.marginLeft = leftie + "px"; // Apply the updated value
+					document.getElementById("floppy-home").style.marginLeft = leftie2 + "px"; // Apply the updated value
+					document.getElementById("floppy-back").style.marginLeft = leftie1 + "px"; // Apply the updated value
+					document.getElementById("floppy-links").style.marginLeft = leftie3 + "px"; // Apply the updated value
+					document.getElementById("floppy-photos").style.marginLeft = leftie4 + "px"; // Apply the updated value
+				},10)
+				setTimeout(() => {
+			        clearInterval(interval1);  // Stop the interval after 5 seconds
+			    }, 500);
+			}
+			async function floppybackclicked(){
+				let decr = 40;
+				let leftie1 = parseInt(document.getElementById("floppy-back").style.marginLeft || 0, 10);
+				let leftie = parseInt(document.getElementById("floppy-abtme").style.marginLeft || 0, 10);
+				let leftie2 = parseInt(document.getElementById("floppy-home").style.marginLeft || 0, 10);
+				let leftie3 = parseInt(document.getElementById("floppy-home").style.marginLeft || 0, 10);
+				let leftie4 = parseInt(document.getElementById("floppy-photos").style.marginLeft || 0, 10);
+				interval2 = setInterval(() => {
+					leftie -= decr;
+					leftie1 -= decr;
+					leftie2 -= decr;
+					leftie3 -= decr;
+					leftie4 -= decr;
+					decr += 1;
+					document.getElementById("floppy-abtme").style.marginLeft = leftie + "px"; // Apply the updated value
+					document.getElementById("floppy-back").style.marginLeft = leftie1 + "px"; // Apply the updated value
+					document.getElementById("floppy-home").style.marginLeft = leftie2 + "px"; // Apply the updated value
+					document.getElementById("floppy-links").style.marginLeft = leftie3 + "px"; // Apply the updated value
+					document.getElementById("floppy-photos").style.marginLeft = leftie4 + "px"; // Apply the updated value
+				},10)
+				setTimeout(() => {
+			        clearInterval(interval2);  // Stop the interval after 5 seconds
+			    }, 500);
+			    document.getElementById("floppyholder").style.display = "block";
+			     // Apply the updated value
+			}
+			
+			
+			
+			function buttonHover() {
+			    this.style.boxShadow = '0 0 0 1px #aaa, 0 0 0 2px #ddd, 0 0 0 3px #000';
+			}
+			function buttonActive() {
+			    this.style.color = '#fff';
+			    this.style.backgroundColor = '#666';
+			    this.style.boxShadow = `
+			        var(--button-hover-bezel),
+			        inset -1px -1px 0px 0px #888,
+			        inset -2px -2px 0px 0px #777,
+			        inset 1px 1px 0px 0px #444,
+			        inset 2px 2px 0px 0px #555`;
+			}
+			
+			function buttonInactive() {
+			    this.style.color = ''; // Reset text color
+			    this.style.backgroundColor = ''; // Reset background color
+			    this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff'; // Reset box shadow
+			}
+			
+			async function buttonClick(thingamajig){
+				document.getElementById("TimezoneClock").style.display = "none";
+				document.getElementById("Lastfm").style.display = "none";
+				document.getElementById("Nekostats").style.display = "none";
+				document.getElementById(thingamajig).style.display = "block";
+				if(thingamajig == 'TimezoneClock'){
+					document.getElementById("scriptExample").innerHTML = '<h2 style="margin: auto 20px auto 20px"> ^^ The clock above is using this script</h2>';
+				}
+				else if(thingamajig == 'Lastfm'){
+					document.getElementById("scriptExample").innerHTML = '<h2 style="margin: auto 20px auto 20px"> ^^ The radio above is using this script</h2>';
+				}
+				else if(thingamajig == 'Nekostats'){
+					document.getElementById("scriptExample").innerHTML = `<h2 style="margin-top: 2px; margin-bottom: 2px;">Stats</h2>
+    		<p id="created"></p>
+    		<p id="updated"></p>
+    		<p id="visitors"></p>
+    		<p id="followers"></p>`;
+	    		let myusername = "astracelestine"; // <<<--- Insert your username here!
+					
+					(async () => {
+					  try {
+					    const request = await fetch(`https://nekoweb.org/api/site/info/${myusername}`);
+					    const json = await request.json();
+					
+					    const updated = new Date(json.updated_at).toLocaleDateString("en-GB"); // Formats Last Updated text
+					    const created = new Date(json.created_at).toLocaleDateString("en-GB"); // Formats Creation Date text
+					
+					    if (document.getElementById("created")) document.getElementById("created").innerHTML = `<mark style="background-color: #302f28;color:#a39c7c">Created</mark>: ${created}`;
+					    if (document.getElementById("updated")) document.getElementById("updated").innerHTML = `<mark style="background-color: #302f28;color:#a39c7c">Updated</mark>: ${updated}`;
+					    if (document.getElementById("visitors")) document.getElementById("visitors").innerHTML = `<mark style="background-color: #302f28;color:#a39c7c">Visits</mark>: ${json.views}`;
+					    if (document.getElementById("followers")) document.getElementById("followers").innerHTML = `<mark style="background-color: #302f28;color:#a39c7c">Followers</mark>: ${json.followers}`;
+					  } catch (error) {
+					    console.error(error);
+					    // If you wish to insert some fallback here, you may do so!
+					  }
+					})();
+				}
+			}
+			
+			
+			
+			// Add event listeners to the button
+			document.querySelectorAll('.command_button').forEach(button => {
+			    button.addEventListener('mouseover', buttonHover);
+			    button.addEventListener('mousedown', buttonActive);
+			    button.addEventListener('mouseup', buttonInactive);
+			    button.addEventListener('mouseout', buttonInactive);
+			});
+			
+			function timezoneClockUpdate(){
+				document.getElementById("timezoneClockHtml").innerHTML = `<!-- PLACE THE FOLLOWING CODE IN YOUR HTML FILE WHERE YOU WANT IT TO DISPLAY -->
+<!-- PLACE IT IN THE BODY; DO NOT PUT IT IN THE HEAD SECTION -->
+<!-- FEEL FREE TO STYLE IT AND MODIFY HOWEVER YOU WANT AS LONG AS YOU DON'T REMOVE THE id=\"\"s -->
+
+<p>UTC${document.getElementById("UTChemisphere").value}${String(document.getElementById("UTCtimezoneCodeHr").value)}:${String(document.getElementById("UTCtimezoneCodeMin").value % 60)} || ${document.getElementById("timezoneClockLocation").value}</p>
+${document.getElementById("timezoneTimeFormat").value}
+${document.getElementById("timezoneDateFormat").value}`;
+				document.getElementById("timezoneClockJs").innerHTML = `// PLACE THE FOLLOWING CODE IN THE .js FILE OR IN A SCRIPT TAG
+function isDivisible(x, y){
+        if(x%y==0){
+            return true;
+        }else{
+            return false;
+        }
+    }
+    function isLeap(year){
+        if(isDivisible(year, 4) || isDivisible(year, 400)){
+            return true;
+        }else{
+            return false;
+        }
+    }\
+function updateTime() {
+    var hrOffset = ${String(document.getElementById("UTCtimezoneCodeHr").value)}
+    var minOffset = ${String(document.getElementById("UTCtimezoneCodeMin").value % 60)}
+    var hemisphere = \"${document.getElementById("UTChemisphere").value}\"
+    var dateTime_now = new Date()
+    var dateTime_now_utc_str = dateTime_now.toString()
+    let localtimezonehr = Number(dateTime_now_utc_str.substring(29,31))
+    let localtimezoneFullhr = Number(dateTime_now_utc_str.substring(28,31))
+    let localtimezonemin = Number(dateTime_now_utc_str.substring(31,33))
+    let localhemisphere = dateTime_now_utc_str.substring(28,29)
+    let timeYearFull = Number(dateTime_now_utc_str.substring(11,15))
+    let timeMon = dateTime_now_utc_str.substring(4,7)
+    let timeDay = Number(dateTime_now_utc_str.substring(8,10))
+    let timeWeekday = dateTime_now_utc_str.substring(0,3)
+    let timehr = Number(dateTime_now_utc_str.substring(16,18))
+    let timeMin = Number(dateTime_now_utc_str.substring(19,21))
+    let timeSec = Number(dateTime_now_utc_str.substring(22,24))
+            if(hemisphere == "-") 
+            hrOffset *= -1
+            minOffset *= -
+        
+        if(minOffset+timeMin > 59)
+            timehr += 1
+            timeMin += minOffset - 60
+        }else if(minOffset + timeMin < 0)
+            timehr -= 1
+            timeMin += minOffset + 60
+        
+        console.log(timeMon)
+        console.log(timeYearFull)
+        if((timehr + 24 - localtimezoneFullhr + hrOffset)%24 < 10)
+            document.getElementById("hr").innerHTML = "0" + String((timehr + 24 - localtimezoneFullhr + hrOffse)%2
+        }else
+            document.getElementById("hr").innerHTML = String((timehr + 24 -localtimezoneFullhr + hrOffset)%24);
+        
+        const maxDaysReg = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+        const maxDaysLeap = [31, 29, 31, 30 ,31, 30, 31, 31, 30 ,31, 30 ,31];
+        const weekdays = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+        const months = ["Jan", "Feb", "Mar", "Apr", "Jun", "Jul", "Aug", "Sep", "Nov", "Dec"]
+        if((timehr + 24 - localtimezoneFullhr + hrOffset)%24 < 10){
+            document.getElementById("hr").innerHTML = "0" + String((timehr + 24 - localtimezoneFullhr + hrOffset)%24);
+        }else{
+            document.getElementById("hr").innerHTML = String((timehr + 24 - localtimezoneFullhr + hrOffset)%24);
+        }
+        if(timehr-localtimezoneFullhr+hrOffset < 0){
+            if(timeDay - 1 < 0){
+                if(!isLeap(timeYearFull)){
+                    document.getElementById("date").innerHTML = maxDaysReg[months.indexOf(timeMon) - 1];
+                }else{
+                    document.getElementById("date").innerHTML = maxDaysLeap[months.indexOf(timeMon) - 1];
+                }
+                document.getElementById("mo").innerHTML = months[months.indexOf(timeMon) - 1];
+            }else{
+                if(timeDay - 1 < 10){
+                    document.getElementById("date").innerHTML = "0" + String(timeDay - 1);
+                }
+                else{
+                    document.getElementById("date").innerHTML = String(timeDay - 1);
+                }
+            }
+            document.getElementById("weekday").innerHTML = weekdays[weekdays.indexOf(String(timeWeekday)) - 1];
+        }else if(timehr-localtimezoneFullhr+hrOffset > 24){
+            if(!isLeap(timeYearFull)){
+                if(timeDay + 1 > maxDaysReg[months.indexOf(String(timeMon))]){
+                    document.getElementById("mo").innerHTML = months[months.indexOf(timeMon) + 1];
+                    document.getElementById("date").innerHTML = "01";
+                }else{
+                    if(timeDay + 1 < 10){
+                        document.getElementById("date").innerHTML = "0" + String(timeDay + 1);
+                    }
+                    else{
+                        document.getElementById("date").innerHTML = String(timeDay + 1);
+                    }
+                }
+            }else{
+                if(timeDay + 1 > maxDaysLeap[months.indexOf(String(timeMon))]){
+                    document.getElementById("date").innerHTML = "01";
+                    document.getElementById("mo").innerHTML = months[months.indexOf(timeMon) + 1];
+                }else{
+                    if(timeDay + 1 < 10){
+                        document.getElementById("date").innerHTML = "0" + String(timeDay + 1);
+                    }
+                    else{
+                        document.getElementById("date").innerHTML = String(timeDay + 1);
+                    }
+                }
+            }
+            document.getElementById("weekday").innerHTML = weekdays[weekdays.indexOf(String(timeWeekday)) + 1];
+        }else{
+            if(timeDay < 10){
+                document.getElementById("date").innerHTML = "0" + String(timeDay);
+            }
+            else{
+                document.getElementById("date").innerHTML = String(timeDay);
+            }
+            document.getElementById("weekday").innerHTML = String(timeWeekday)
+            document.getElementById("mo").innerHTML = String(timeMon)
+        }
+                if(timehr-localtimezoneFullhr+hrOffset < 0 && timeMon == "Jan" && timeDay == 1){
+            document.getElementById("yr").innerHTML = String(timeYearFull - 1).slice(-2);
+        }else if(timehr-localtimezoneFullhr+hrOffset > 24 && timeMon == "Dec" && timeDay == 31){
+            document.getElementById("yr").innerHTML = String(timeYearFull + 1).slice(-2);
+        }else{
+            document.getElementById("yr").innerHTML = String(timeYearFull).slice(-2);
+        }
+        console.log(timehr);
+        console.log(localtimezonehr);
+        console.log(localtimezonemin);
+        if(localtimezonemin == 0){
+            document.getElementById("min").innerHTML = String(timeMin);
+            document.getElementById("sec").innerHTML = String(timeSec);
+            if(timeMin < 10){
+                document.getElementById("min").innerHTML = "0" + String(timeMin);
+            }
+            if(timeSec < 10){
+                document.getElementById("sec").innerHTML = "0" + String(timeSec);
+            }
+        }else if(localhemisphere == "+"){
+            document.getElementById("min").innerHTML = String((timeMin + 60 - localtimezonemin) % 60);
+            document.getElementById("sec").innerHTML = String(timeSec);
+            if((timeMin + 60 - localtimezonemin) % 60 < 10){
+                document.getElementById("min").innerHTML = "0" + String((timeMin + 60 - localtimezonemin) % 60);
+            }
+            if(timeSec < 10){
+                document.getElementById("sec").innerHTML = "0" + String(timeSec);
+            }
+        }
+    }
+    setInterval(updateTime, 1000);
+    updateTime();
+    var dateTime_now = new Date();
+    var dateTime_now_utc_str = dateTime_now.toString();
+    console.log(dateTime_now_utc_str);`;
+			}
+
+		function LastfmUpdate(){
+							console.log("shitfucker");
+							document.getElementById("LastfmJs").innerHTML = `
+// PLACE THE FOLLOWING CODE EITHER IN A .js FILE THAT IS LINKED TO YOUR HTML FILE OR WITHIN A < script > tag
+
+// MIT License
+
+// Copyright (c) 2024 maxpixels/max.nekoweb.org
+// 
+// Permission is hereby granted, free of charge, to any person obtaining a copy
+// of this software and associated documentation files (the "Software"), to deal
+// in the Software without restriction, including without limitation the rights
+// to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+// copies of the Software, and to permit persons to whom the Software is
+// furnished to do so, subject to the following conditions:
+// 
+// The above copyright notice and this permission notice shall be included in all
+// copies or substantial portions of the Software.
+// 
+// THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+// IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+// FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+// AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+
+const USERNAME = \"${String(document.getElementById("lastFMusername").value)}\";
+const BASE_URL = \`https://lastfm-last-played.biancarosa.com.br/\${USERNAME}/latest-song\`;
+
+const getTrack = async() => {
+	const request = await fetch(BASE_URL);
+	const json = await request.json();
+	let status
+
+
+let isPlaying = json.track['@attr]?.nowplaying || false;
+
+if(!isPlaying){
+	${document.getElementById("notListeningText").value}
+}else{
+	
+}
+
+document.getElementById("listening").innerHTML = \`
+${document.getElementById("LastfmFormat").value}
+};
+
+getTrack();
+setInterval(() => { getTrack(); }, ${document.getElementById("LastfmUpdateEvery").value});
+							`;
+						}
+
+
+
+
+        </script>
+    </body>
+</html>

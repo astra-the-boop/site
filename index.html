@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    	
+    	<style>
+    		{
+    			height: 0px;
+    			width: 0px;
+    			display: inline;
+    			background-image: url("https://file.garden/Z1rkYOKl12fQ7vD8/img/Image%20from%20FreeConvert.png");
+    		}
+            .crt::before {
+                content: " ";
+                display: block;
+                position: fixed;
+                top: 0;
+                left: 0;
+                bottom: 0;
+                right: 0;
+                background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+                z-index:50;
+                background-size: 100% 2px, 3px 100%;
+                pointer-events: none;
+            }
+
+            @keyframes flicker {
+                0% { opacity: 0.27861; }
+                5% { opacity: 0.34769; }
+                10% { opacity: 0.23604; }
+                15% { opacity: 0.10626; }
+                20% { opacity: 0.18128; }
+                25% { opacity: 0.10626; }
+                30% { opacity: 0.18128; }
+                35% { opacity: 0.23604; }
+            }
+
+            .crt::after {
+                content: " ";
+                display: block;
+                position: fixed;
+                top: 0;
+                left: 0;
+                bottom: 0;
+                right: 0;
+                background: rgba(18, 16, 16, 0.1);
+                opacity: 0;
+                z-index: 50;
+                pointer-events: none;
+                animation: flicker 0.15s infinite;
+            }
+            
+            /* apply a natural box layout model to all elements */
+			*,
+			*:before,
+			*:after {
+			    -moz-box-sizing: border-box;
+			    -webkit-box-sizing: border-box;
+			    box-sizing: border-box;
+			}
+			
+			@font-face {
+			    font-family: "ChicagoFLF";
+			    src: url('/img/ChicagoFLF.ttf');
+			}
+			
+			:root {
+			    --button-box-shadow:
+				inset -1px -1px 0px 0px #777,
+				inset -2px -2px 0px 0px #aaa,
+				inset 1px 1px 0px 0px #ddd,
+				inset 2px 2px 0px 0px #fff;
+			    --button-hover-bezel:
+				0 0 0 1px #aaa,
+				0 0 0 2px #ddd,
+				0 0 0 3px #000;
+			}
+			
+			
+			button {
+			    font-family: inherit;
+			    font-size: inherit;
+			    color: inherit;
+			}
+			a {
+			    color: #000;
+			}
+			:focus {outline:none;}
+			::-moz-focus-inner {border:0;}
+			
+			/* Window layout */
+			
+			.content {
+			    position: relative;
+			    z-index: 2;
+			    font-size: 12px;
+			    font-weight: normal;
+			    width: 500px;
+			    margin: 100px auto 0;
+			    border: 1px solid #111;
+			    background: #ccc;
+			    box-shadow:
+				1px 2px #111,
+				inset 1px 1px 0px 0px #fff,
+				inset -1px -1px 0px 0px #999;
+			}
+			.content .inner {
+			    margin: 2px 4px 4px 4px;
+			    border: 1px solid #111;
+			    background-color: #ddd;
+			    box-shadow:
+				-1px -1px 0px 0px #999,
+				1px 1px 0px 0px #fff,
+				inset 1px 1px 0px 0px #fff,
+				inset -1px -1px 0px 0px #999;
+			}
+			.title {
+			    width: 100%;
+			    text-align: center;
+			    font-size: inherit;
+			    font-weight: inherit;
+			    padding: 1px 0;
+			    background-size: 3px 2px;
+			    margin: 0 0 0 0;
+			}
+			.content .icon {
+			    text-align: center;
+			    margin: 1em 0;
+			}
+			.content ul {
+			    list-style-type: none;
+			    margin: 2px 0 1.5em 0;
+			    padding: 0 0 0 2em;
+			    font-size: 12px;
+			}
+			.footer {
+			    width: 400px;
+			    text-align: center;
+			    margin: 2em auto 0;
+			    font-size: 12px;
+			}
+			.control-box {
+			    position: absolute;
+			    top: 3px;
+			    padding: 1px;
+			    background-color: #222;
+			    box-shadow:
+				inset -1px -1px 0px 0px #fff,
+				inset 1px 1px 0px 0px #888;
+			}
+			.close-box.control-box {
+			    left: 4px;
+			}
+			.control-box-inner {
+			    display: block;        
+			    height: 12px;
+			    width: 12px;
+			    background-image:
+				linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);
+			    border: 1px solid #222;
+			    box-shadow:
+				inset 1px 1px 0px 0px #ccc,
+				inset -1px -1px 0px 0px #888;
+			    text-indent: -99999em;
+			}
+			.control-box-inner:active {
+			    box-shadow: none;
+			}
+			.zoom-box.control-box {
+			    right: 20px;
+			}
+			.zoom-box-inner {
+			    height: 6px;
+			    width: 7px;
+			    border-bottom: 1px solid #000;
+			    border-right: 1px solid #000;
+			}
+			.windowshade-box.control-box {
+			    right: 4px;
+			}
+			.windowshade-box-inner {
+			    margin-top: 3px;
+			    height: 3px;
+			    border-top: 1px solid #000;
+			    border-bottom: 1px solid #000;
+			}
+			.content .command_button {
+			    height: 22px;
+			    background-color: #dedede;
+			    display: inline-block;
+			    margin-bottom: 7px;
+			    margin-left: 14px;
+			    border-radius: 3px;
+			    border: 1px solid #000;
+			    box-shadow: var(--button-box-shadow);
+			}
+			.content .command_button:hover {
+			    box-shadow:
+				var(--button-box-shadow),
+			        var(--button-hover-bezel);
+			}
+			.content .command_button:active {
+			    color: #fff;
+			    background-color: #666;
+			    box-shadow:
+				var(--button-hover-bezel),
+				inset -1px -1px 0px 0px #888,
+				inset -2px -2px 0px 0px #777,
+				inset 1px 1px 0px 0px #444,
+				inset 2px 2px 0px 0px #555;
+			}
+			/* Hide only visually, but have it available for screenreaders & for SEO purposes. See h5bp.com/v */
+			.visuallyhidden {
+			    border: 0;
+			    clip: rect(0 0 0 0);
+			    height: 1px;
+			    margin: -1px;
+			    overflow: hidden;
+			    padding: 0;
+			    position: absolute;
+			    width: 1px;
+			}
+			
+			.clearfix:before,
+			.clearfix:after {
+			    content: " ";
+			    display: table;
+			}
+			
+			.clearfix:after {
+			    clear: both;
+			}
+
+        </style>
+        <title>astra's internet machine</title>
+    </head>
+    <body style="background-color: black; overflow-y: hidden">
+    	
+    	<div id="macDisplayLoading" style="position: absolute;z-index:-2; width: 10000px; min-height:10000px;max-height:10000px;font-size:20px; overflow-y:disabled; color:#fbd6ff; text-shadow: 2px 2px #fbd6ff; background-color: #1c0016; display:none;font-family: ChicagoFLF">
+    		
+    	</div>
+    	<img src="https://file.garden/Z1rkYOKl12fQ7vD8/img/Colorful%20Fireworks%20GIF.gif" style="z-index:99999; position: absolute; display: inline-block; margin-left: 1100px; height: 200px">
+    	<img src="https://file.garden/Z1rkYOKl12fQ7vD8/img/2025.png" style="z-index:99999; position: absolute; display: inline-block; margin-left: 1200px; height: 100px">
+        <div id="macDisplayContent" style="position: absolute;z-index:-1; width: 615px; min-height:500px;max-height:500px; overflow-y:scroll; left: 338px; top:95px; background-color: #fbd6ff; display:none;font-family: ChicagoFLF">
+        	<img src="https://file.garden/Z1rkYOKl12fQ7vD8/img/Illustration.png" style="position: absolute; width: 200px;z-index: 3; rotate: -15deg; margin-top: 30px">
+            <div id="content" class="content" style="font-family:ChicagoFLF">
+		    <div class="control-box close-box"><a class="control-box-inner"></a></div>
+		    <div class="control-box zoom-box"><div class="control-box-inner"><div class="zoom-box-inner"></div></div></div>
+		    <div class="control-box windowshade-box"><div class="control-box-inner"><div class="windowshade-box-inner"></div></div></div>
+		    <h1 class="title" style="font-family:ChicagoFLF">⋜ WELCOME TO MY WEBSPACE ⋝</h1>
+		    <div class="inner">
+		    	<br>
+		    	
+		      <ul>
+		      	<li>Greetings! I'm Astra - a teenage girl raised on the internet - and you're currently at the landing page to my corner on the small indie web, away from the centralized net!</li>
+		      	<li>Scroll down to check out my site! <3</li>
+		      </ul>
+		    </div>
+		 </div>
+		 
+            <div id="content" class="content" style="font-family:ChicagoFLF; margin-top: 5px">
+		    <div class="control-box close-box"><a class="control-box-inner"></a></div>
+		    <div class="control-box zoom-box"><div class="control-box-inner"><div class="zoom-box-inner"></div></div></div>
+		    <div class="control-box windowshade-box"><div class="control-box-inner"><div class="windowshade-box-inner"></div></div></div>
+		    <h1 class="title" style="font-family:ChicagoFLF">⯃ DISCLAIMER ⯃</h1>
+		    <div class="inner">
+		    	<br>
+		    	
+		      <ul>
+		      	<li>Before entering, note that this site:</li>
+			<li>⚠ May contain mentions of mental health, trauma, and mental disorders</li>
+			<li>⚠ Contains discussion of politics</li>
+			<li>⚠ Contains swearing</li>
+			<li>⚠ Uses iframes and JavaScript</li>
+			<li>⚠ Contains autoplaying music</li>
+			<li>⚠ Best viewed in 1920x1080</li>
+		      </ul>
+		      <button class="command_button" onclick="proceedClicked()">Proceed</button>
+		    </div>
+		 </div>
+		 <div id="contentStuff" class="content" style="font-family:ChicagoFLF; margin-top: 5px; margin-bottom: 5px; display: none">
+		    <div class="control-box close-box"><a class="control-box-inner"></a></div>
+		    <div class="control-box zoom-box"><div class="control-box-inner"><div class="zoom-box-inner"></div></div></div>
+		    <div class="control-box windowshade-box"><div class="control-box-inner"><div class="windowshade-box-inner"></div></div></div>
+		    <h1 class="title" style="font-family:ChicagoFLF">⇥ ENTER ⇤</h1>
+		    <div class="inner">
+		    	<br>
+		    	<li>Select one of the pages below to enter:</li>
+		      </ul>
+		      <br>
+		      <button class="command_button" onclick="mainClick()">ASTRA'S WEBSPACE (Under Construction)</button>
+		      <br><button class="command_button" onclick="trbClick()">Tropical Rice Bowl Webring</button><button class="command_button" onclick="classicClick()">Classic version (depreciated)</button>
+		    </div>
+		 </div>
+		    </div>
+		 </div><br></div>
+        <div class="crt" id="macDisplay" z-index="0" style="display: none">
+            <img src="https://files.catbox.moe/e5xuy1.png" id="macDisplayBg" style="position: absolute; width: 700px; margin-left: 300px; margin-top:100px">
+        </div>
+        <audio src="https://files.catbox.moe/dd0tef.mp3" id="startupChime"></audio>
+
+        <img src="https://file.garden/Z1rkYOKl12fQ7vD8/img/Image%20from%20FreeConvert.png" id="imacg3" style="z-index: 99;margin-left: 50px;margin-top: 0px;position: absolute; height: 7153.0758px; pointer-events:none">
+        <img src="https://file.garden/Z1rkYOKl12fQ7vD8/img/Screenshot%202024-12-01%20at%2013.06.57.png" id="astra" style="z-index: 1000;margin-left:850px; margin-top: 250px; height: 600px; margin-right: auto; position: absolute;">
+        <img src="https://file.garden/Z1rkYOKl12fQ7vD8/img/Illustration6.png" id="speechBubble" style="z-index: 1000;margin-left:1050px; margin-top: 200px; position: absolute; width: 300px">
+        <div style="margin-left:1080px; z-index: 1000;margin-top: 210px; position: absolute; width: 250px; color: black" id="speechText">
+            <p>----Hallo~ I'm astra! Thanks for visiting the internet machine! Click on the iMac G3 to start!</p>
+        </div>
+
+        <table id="mac1" onclick="macClicked()" style="width: 775px; z-index: 98;height: 750px; z-index:101; position: absolute; left: 250px;"></table>
+
+        <script>
+            let macOn = false;
+            
+            // Sleep function returns a promise that resolves after the specified time (in ms)
+            function sleep(ms) {
+                return new Promise(resolve => setTimeout(resolve, ms));
+            }
+			
+			let interval1;
+			let interval2;
+			
+            // Make macClicked an async function to handle await
+            async function macClicked() {
+                if (macOn === false) {
+                    macOn = true;
+                    document.getElementById("mac1").style.display = "none";
+                    document.getElementById("startupChime").play();
+                    
+                    // Wait for 3 seconds before showing the CRT display
+                    await sleep(3000);
+                    document.getElementById("macDisplay").style.display = "block";
+                    
+                    // Wait for 2 more seconds before changing the background image
+                    await sleep(2000);
+                    document.getElementById("macDisplayBg").src = "https://files.catbox.moe/k7j1bk.png";
+                    document.getElementById("speechText").innerHTML = "<p>Hover over a section and I'll explain further!</p><p>Also do note that this landing page is still a work in progress! There'll be tons more to come! <3 </p>"
+                    
+                    await sleep(4000);
+                    document.getElementById("macDisplayBg").style.display = "none";
+                    document.getElementById("macDisplayContent").style.display = "block";
+                }
+            }
+            
+            async function byebye() {
+			    let astraTop = parseInt(document.getElementById("astra").style.marginTop || 0, 10);
+			    let speechTop = parseInt(document.getElementById("speechBubble").style.marginTop || 0, 10);
+			    let spTextTop = parseInt(document.getElementById("speechText").style.marginTop || 0, 10);
+				
+			    // Start the interval to move the elements
+			    interval1 = setInterval(() => {
+			        astraTop *= 1.05;  // Increment the top value (this moves the element down)
+			        speechTop *= 1.05;
+			        spTextTop *= 1.05;
+			
+			        document.getElementById("astra").style.marginTop = astraTop + "px"; // Apply the updated value
+			        document.getElementById("speechBubble").style.marginTop = speechTop + "px"; // Apply the updated value
+			        document.getElementById("speechText").style.marginTop = spTextTop + "px"; // Apply the updated value
+			    }, 10);
+			
+			    // Set a timeout to stop the interval after 5 seconds
+			    setTimeout(() => {
+			        clearInterval(interval1);  // Stop the interval after 5 seconds
+			    }, 5000);
+			    
+			    let decr = 1;
+			    let decrx = 1;
+			    let g3Left = parseInt(document.getElementById("imacg3").style.marginLeft || 0, 10);
+			    let g3Top = parseInt(document.getElementById("imacg3").style.marginTop || 0, 10);
+			    let g3Height = parseInt(document.getElementById("imacg3").style.height || 0, 10);
+			    
+			    document.getElementById("macDisplayContent").style.display = "none";
+			    document.getElementById("macDisplayLoading").style.display = "block";
+			    
+			    interval2 = setInterval(() => {
+			        g3Left -= 26;  // Increment the top value (this moves the element down)
+			        g3Top -= 10;
+			        g3Height *= 1.03;
+			//
+			        document.getElementById("imacg3").style.marginTop = g3Top + "px"; // Apply the updated value
+			        document.getElementById("imacg3").style.marginLeft = g3Left + "px"; // Apply the updated value
+			        document.getElementById("imacg3").style.height = g3Height + "px"; // Apply the updated value
+			    }, 10);
+			    setTimeout(() => {
+			        clearInterval(interval2);  // Stop the interval after 5 seconds
+			    }, 530);
+			    await sleep(530);
+			    document.getElementById("imacg3").style.display = "none";
+			   
+			}
+			async function trbClick(){
+				byebye();
+				await sleep(500)
+			   	document.getElementById("macDisplayLoading").innerHTML = '<p style="margin-top: 0px">Last login: Fri 6 Dec 13:57:00 on ttys005</p><p>nekoweb@astra.celestine ~ % cd /webring/tropical-rice-bowl/index.html␣</p>';
+			   	await sleep(2000);
+			   	document.getElementById("macDisplayLoading").innerHTML = '<p style="margin-top: 0px">Last login: Fri 6 Dec 13:57:00 on ttys005</p><p>nekoweb@astra.celestine ~ % cd /webring/tropical-rice-bowl/index.html</p><p>Loading..␣</p>';
+			   	window.location.href = "https://astracelestine.nekoweb.org/webring/tropical-rice-bowl";
+			}
+			async function classicClick(){
+				byebye();
+				await sleep(500)
+			   	document.getElementById("macDisplayLoading").innerHTML = '<p style="margin-top: 0px">Last login: Fri 6 Dec 13:57:00 on ttys005</p><p>nekoweb@astra.celestine ~ % cd /home/index.html␣</p>';
+			   	await sleep(2000);
+			   	document.getElementById("macDisplayLoading").innerHTML = '<p style="margin-top: 0px">Last login: Fri 6 Dec 13:57:00 on ttys005</p><p>nekoweb@astra.celestine ~ % cd /home/index.html</p><p>Loading..␣</p>';
+			   	window.location.href = "https://astracelestine.nekoweb.org/home";
+			}
+			async function mainClick(){
+				byebye();
+				await sleep(500)
+			   	document.getElementById("macDisplayLoading").innerHTML = '<p style="margin-top: 0px">Last login: Fri 6 Dec 13:57:00 on ttys005</p><p>nekoweb@astra.celestine ~ % cd /home/new.html␣</p>';
+			   	await sleep(2000);
+			   	document.getElementById("macDisplayLoading").innerHTML = '<p style="margin-top: 0px">Last login: Fri 6 Dec 13:57:00 on ttys005</p><p>nekoweb@astra.celestine ~ % cd /home/new.html</p><p>Loading..␣</p>';
+			   	window.location.href = "https://astracelestine.nekoweb.org/home/new.html";
+			}
+           function proceedClicked() {
+           		document.getElementById("contentStuff").style.display = "block";
+           }
+        </script>
+
+        
+    </body>
+</html>

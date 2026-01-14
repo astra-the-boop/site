@@ -1,0 +1,27 @@
+<rss version="2.0">
+    <channel>
+        <title>posts from example.org</title>
+        <description>my blog</description>
+        <link>https://example.org/blog</link>
+        
+        <item>
+            <title>post 2</title>
+            <description>description of post 2</description>
+            <link>https://example.org/post-2</link>
+            <guid>post-2</guid>
+            <pubDate>Wed 17 Apr 2024, 04:38:00 -0400</pubDate>
+        </item>
+        <item>
+            <title>post 1</title>
+            <description>description of post 1</description>
+            <link>https://example.org/post-1</link>
+            <guid>post-1</guid>
+            <pubDate>Mon 02 Jan 2023, 06:36:00 -0500</pubDate>
+            <style>
+                .post-box .post-title {
+                    color: red;
+                }
+            </style>
+        </item>
+    </channel>
+</rss>

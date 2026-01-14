@@ -1,0 +1,65 @@
+webring = {
+
+  // list of sites in the ring
+  sites: [
+    "https://astracelestine.nekoweb.org",
+    "https://summertime.nekoweb.org",
+    "https://missing-love.neocities.org",
+    "https://scythe.nekoweb.org/",
+    "https://bang1338.nekoweb.org",
+    // "https://tsukinio.nekoweb.org/",
+    "https://crystalclearcrystalline.neocities.org/",
+    "http://heartcity2you.nekoweb.org",
+    "https://ultrakill.nekoweb.org",
+    "https://zziz.nekoweb.org",
+    "https://darkosparko.nekoweb.org",
+    "https://skeliana.neocities.org/",
+    "https://dynazenta.neocities.org",
+    "https://axefiend.neocities.org",
+    "https://natural-stupidity.neocities.org",
+    "https://rayncoat.nekoweb.org/",
+    "https://cookieface678.neocities.org/",
+    "https://midosuji.neocities.org",
+    "https://wriorango.neocities.org",
+    "https://siffarooni.neocities.org/",
+    "https://amfmradio.nekoweb.org/",
+    "https://jbcarreon123.nekoweb.org",
+    "https://xylathemoth.neocities.org/",
+    "https://bechnokid.neocities.org",
+    "https://u-u.boo/",
+    "https://bugwatcher.nekoweb.org/",
+    "https://seeingstarz.nekoweb.org/",
+    "https://dykishdoghouse.neocities.org/",
+    "https://ridvenge.com/",
+    "https://thapat.me",
+    "https://xsolimini.fr"
+  ],
+
+  // html inserted as your widget
+  // PREV and NEXT get replaced with neighboring site urls
+  widgets: {
+    default: `
+      <a href="PREV" style="color: #804121"><span><< </span></a> 
+        <a href="https://astracelestine.nekoweb.org/webring/tropical-rice-bowl" style="color:#804121"><span># </span></a> <span>🌴🍚</span>
+        <a href="NEXT" style="color:#804121"> <span> >></span></a>
+    `,
+    
+  },
+
+  // html inserted instead of your widget on sites that aren't in the ring
+  error: "<div>This site isn't part of the <a href='https://astracelestine.nekoweb.org/webring/tropical-rice-bowl'>Tropical Rice Bowl webring</a> yet. Remember to clear cache and wait!</div>",
+
+};
+
+
+
+// code
+webring.index = location.href.startsWith("file://") ? 0 : webring.sites.findIndex(url => location.href.startsWith(url));
+if (webring.index === -1) document.currentScript.outerHTML = webring.error;
+else {
+  let widget = webring.widgets[document.currentScript.dataset.widget] ?? webring.widgets[Object.keys(webring.widgets)[0]];
+  widget = widget.replace("PREV", webring.sites.at(webring.index - 1));
+  widget = widget.replace("NEXT", webring.sites[(webring.index + 1) % webring.sites.length]);
+  document.currentScript.outerHTML = widget;
+}
+delete webring;

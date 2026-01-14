@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>folklore</title>
+        <script src="script.js"></script>
+        <link rel="stylesheet" href="https://unpkg.com/7.css">
+        <style>
+        	@font-face { font-family: folklore; src: url('https://file.garden/Z1rkYOKl12fQ7vD8/font/FeENit2.ttf'); }
+        </style>
+    </head>
+    <body style="background-image: linear-gradient(186deg, rgba(34,34,34,1) 0%, rgba(170,170,170,1) 71%, rgba(238,238,238,1) 100%); background-repeat: no-repeat; background-size: 100% 100%;background-attachment: fixed; ">
+    	<table style="position: relative; margin: 230px auto auto; width: 1000px"><td>
+    		
+    		<h1 style="font-family: folklore; position: absolute;  top: -70px; left: 370px">folklore</h1>
+    	
+    	<script>
+			let firstInterval;
+        	let secondInterval;
+        	let leftism = 70; 
+	        function folkloreHover() {
+	            
+	            firstInterval = setInterval(() => {
+	            	clearInterval(secondInterval);
+	                document.getElementById("vinylDisk").style.left = leftism + "px";
+	                leftism *= 1.1;
+	                if (leftism > 100) {
+	                	leftism *= 1.1;
+	                }
+	                if (leftism > 270) {
+	                	leftism /= 1.18;
+	                }
+	                if (leftism > 330) { 
+	                    clearInterval(firstInterval);
+	                }
+	            }, 10); 
+	        }
+	        function folkloreOut() {
+	        // Clear the first interval if it's running
+	        clearInterval(firstInterval);
+	
+	        // Start the second interval to move the vinyl disk back to the left
+	        secondInterval = setInterval(() => {
+	            document.getElementById("vinylDisk").style.left = leftism + "px";
+	            leftism /= 1.1; // Decelerate the movement
+	
+	            if (leftism < 100) {
+	                leftism /= 1.1;  // Continue decelerating
+	            }
+	
+	            if (leftism < 70) {
+	                leftism = 70; // Stop when it reaches the initial position
+	                clearInterval(secondInterval); // Stop the second interval
+	            }
+	        }, 10); 
+	    }
+		</script>
+    	<img id="vinylDisk" src="https://file.garden/Z1rkYOKl12fQ7vD8/img/225738491c7b742e5da41989d34dd838.png" style="position: absolute; width: 300px; top: -200px; left: 70px;">
+    	<img onmouseout="folkloreOut()" onmouseover="folkloreHover()" src="https://file.garden/Z1rkYOKl12fQ7vD8/img/dithered-image.jpeg" style="position: absolute; width: 300px; top: -200px; left: 70px; border: white solid 1px">
+        <div class="window glass active" style="max-width: 689px; margin-top: 90px">
+		  <div class="title-bar">
+		    <div class="title-bar-text">folklore (2020) - Taylor Swift</div>
+		    <div class="title-bar-controls">
+		      <button aria-label="Minimize"></button>
+		      <button aria-label="Maximize"></button>
+		      <button aria-label="Close"></button>
+		    </div>
+		  </div>
+		  
+		  <div class="window-body has-space"><ul role="menubar" class="can-hover" style="margin: -6px -6px -6px">
+			  <li role="menuitem" tabindex="0" aria-haspopup="true">
+			    File
+			    <ul role="menu">
+			      <li role="menuitem">
+			        <a href="https://open.spotify.com/album/1pzvBxYgT6OVwJLtHkrdQK?si=AyAagxDgQXOVUG12VCcd_w">
+			          Open <span>Ctrl+O</span>
+			        </a>
+			      </li>
+			      <li role="menuitem">
+			        <a href="https://youtube.com/playlist?list=OLAK5uy_nWgO-2lNMsx90439Yx0xTWCGIktUc74e8&si=fwe3a7FTtbZBJJwx">
+			          Save <span>Ctrl+S</span>
+			        </a>
+			      </li>
+			      <li role="menuitem" class="has-divider">
+			        <a href="https://music.apple.com/us/album/folklore-deluxe-version/1528112358">
+			          Save As... <span>Ctrl+Shift+S</span>
+			        </a>
+			      </li>
+			      <li role="menuitem"><a href="..">Exit</a></li>
+			    </ul>
+			  </li>
+			  <li role="menuitem" tabindex="0" aria-haspopup="true">
+			    Edit
+			    <ul role="menu">
+			      <li role="menuitem"><a href="#menubar">Undo</a></li>
+			      <li role="menuitem"><a href="#menubar">Copy</a></li>
+			      <li role="menuitem"><a href="#menubar">Cut</a></li>
+			      <li role="menuitem" class="has-divider"><a href="#menubar">Paste</a></li>
+			      <li role="menuitem"><a href="#menubar">Delete</a></li>
+			      <li role="menuitem"><a href="#menubar">Find...</a></li>
+			      <li role="menuitem"><a href="#menubar">Replace...</a></li>
+			      <li role="menuitem"><a href="#menubar">Go to...</a></li>
+			    </ul>
+			  </li>
+			  <li role="menuitem" tabindex="0" aria-haspopup="true">
+			    View
+			    <ul role="menu">
+			      <li role="menuitem" tabindex="0" aria-haspopup="true">
+			        Zoom
+			        <ul role="menu">
+			          <li role="menuitem"><button>Zoom In</button></li>
+			          <li role="menuitem"><button>Zoom Out</button></li>
+			        </ul>
+			      </li>
+			      <li role="menuitem"><a href="#menubar">Status Bar</a></li>
+			    </ul>
+			  </li>
+			  <li role="menuitem" tabindex="0" aria-haspopup="true">
+			    Help
+			    <ul role="menu">
+			      <li role="menuitem"><a href="#menubar">View Help</a></li>
+			      <li role="menuitem"><a href="https://taylorswift.fandom.com/wiki/Folklore">About</a></li>
+			    </ul>
+			  </li>
+			</ul>
+		    <p style="font-size: 20px"><span style="font-family: folklore">folklore </span> <span>is a surprise release, being the eight studio album released by American pop artist Taylor Swift on the 24th of July 2020 alongside its sister album -</span> <span style="font-family:folklore">evermore</span><span>. The album is described to explore themes of escapism, nostalgia, and romanticism, with mellow ballads driven by piano, strings, and muted percussions, and visually adopts the cottagecore aesthetic; music critics often describe the genre as indie folk and alternative rock.</span></p><p style="font-size: 20px"><span>Its themes really resonate with me - as a person with BPD - (with the exception of romanticism - ahem, I'm demiromantic), they really relate to my experiences reminiscing the past, and contemplating my experience with my ex-FPs.</span></p>
+		  <section class="field-row" style="justify-content: flex-end">
+      <button class="default">Next...</button>
+      <a href=".."><button>Close</button></a>
+    </section></div>
+		</div>
+		
+		<div class="window glass active" style="max-width: 700px; margin-top: 9px">
+  <div class="title-bar">
+    <div class="title-bar-text">folklore (2020) - Taylor Swift</div>
+    <div class="title-bar-controls">
+      <button aria-label="Minimize"></button>
+      <button aria-label="Maximize"></button>
+      <button aria-label="Close"></button>
+    </div>
+  </div>
+  <div class="window-body has-space">
+    <menu role="tablist" aria-label="Window with Tabs">
+      <button role="tab" aria-controls="cardigan" aria-selected="true">cardigan</button>
+      <button role="tab" aria-controls="mytearsricochet">my tears ricochet</button>
+      <button role="tab" aria-controls="thelastgreatamericandynasty">the last great american dynasty</button>
+      <button role="tab" aria-controls="food">Food</button>
+    </menu>
+    <article role="tabpanel" id="cardigan">
+      <h2 style="font-family:folklore; margin: 2px 5px">cardigan</h2><p style="font-size: 20px"><span style="font-family: folklore">cardigan</span> - the leading single, and the 2nd track for the <span style="font-family:folklore">folklore</span> album is actually <i>the</i> song that got me into Taylor Swift's music in the first place. It has long been my (or at least one of my) favorite Taylor Swift songs.</p><p style="font-size: 20px">Its calming and flowey beat and melody is really catchy and especially moody to me. The instrumentals harmonizing with Taylor's vocals feeds into my emotions especially during my vulnerable episodes, almost as if a companion walking alongside my mental rollercoasters.</p>
+      <fieldset>
+        <legend>0:00 - 0:14</legend>
+        <div class="field-row">
+        <table>
+        	<td>
+          <h4 style="font-family: folklore">"...high heels on cobblestones"</h4>
+          <p style="font-size: 20px">Prior to looking further into the meaning of the song's lyrics, I didn't really think much into these particular words. Once I did read into it however, the lyric really struck with me, connecting to my past experiences and struggles.</p>
+		  <p style="font-size: 20px"><i>Genuis</i> mentions that walking on cobblestones with high heels is notoriously difficult and unstable, linking this to the unsteadiness of relationships. Living with borderline personality disorder, I struggle with extreme mood swings and splitting, every emotion one may experience, for me feels magnified over a hundred times, making every living second feeling like walking on eggshells - difficult and unstable.</p><p style="font-size:20px">The instrumentals before this lyric also strikes a resemblance to my experience as well. The slow, clear, loud footsteps on stone, magnified by the lack of ambience sound, as if it's the only thing you can hear, similar to the ever so audible paranoid voice at the back of my head slowly taking over.</p>
+			</td>
+		</table>
+      </fieldset>
+      <fieldset>
+        <legend>0:14 - 0:20</legend>
+        <div class="field-row">
+        <table>
+        	<td>
+          <h4 style="font-family:folklore">"When you are young, they assume you know nothing"</h4>
+		    <p style="font-size: 20px">Growing up in a toxic environment, many of my emotins and choices were shut down or coerced by those above me, usually with the excuse of "You're young, you don't know what's the best for yourself". At times, they'd tell me what I'm doing is wrong, that it's not efficient or effective, shut down my way of doing things. They act as if they know better than me about myself, when they have never considered putting themselves in my shoes.</p>
+		    <p style="font-size: 20px">Such is why this lyric hits me so well, having my opinions and actions disregarded and shut down, impacted me heavily throughout teenagehood, rarely being able to express this due to the thought of "parents know best".</p>
+			</td>
+		</table>
+      </fieldset>
+      <fieldset>
+        <legend>0:47 - 1:03</legend>
+        <div class="field-row">
+        <table>
+        	<td>
+          <h4 style="font-family:folklore; margin-bottom: 5px">"Baby, kiss it better, I,</h4>
+          <h4 style="font-family:folklore; margin-top: 10px; margin-bottom: 5px">and when I felt like I was an old cardigan</h4>
+          <h4 style="font-family:folklore;margin-top: 0px; margin-bottom: 5px">under someone's bed</h4>
+          <h4 style="font-family:folklore; margin-top: 0px">You put me on and said I was your favorite."</h4>
+		    <p style="font-size: 20px">Living with borderline personality disorder, I experience a lot of attachment and abandonment issues. At times, the smallest of triggers from my favorite person - whether it be replying late, or an unexpected response - could make me spiral into an episode. For me at least, what really comforts me when I'm unstable, is reaffirmation and attention.</p>
+		    <p style="font-size: 20px">In certain ways, it feels like a drug, it makes me feels great yet I can't live without it (I mean to be fair, I would've needed it at times eventually nevertheless, so a prescription drug would probably suit the description better?). <span style="font-family: folklore">"Baby, kiss it better"</span> for me represents this feeling, where there exists a constant desire for their love and attention.</p>
+		    <p style="font-size: 20px">The other lyrics to me parallels the rollercoaster of emotions, and the comfort of having the person you love showing you attention. <span style="font-family:folklore">"...And when I felt like I was an old cardigan under someone's bed"</span> resembles my experience of irrationally feeling abandoned, hated, and ignored. On the other hand (or rather, <i>"correspondingly"</i>?), the line <span style="font-family: folklore">"You put me on and said I was your favorite."</span> reflects how the people who love me comfort me in such times, like being put on a pedestal when you're at your worst, it felt amazing, which only makes it hurt more when everything ended.</p>
+		    <p style="font-size: 20px">These lyrics hit me hard emotionally, reminding me of these times, making the song so much more emotional for me. The lines are also choruses, repeating throughout the songs multiple times, just heightening the emotional value for me deeply.</p>
+		    
+			</td>
+		</table>
+      </fieldset>
+      <fieldset>
+        <legend>1:05 - 1:12</legend>
+        <div class="field-row">
+        <table>
+        	<td>
+          <h4 style="font-family:folklore; margin-bottom: 5px">"A friend to all is a friend to none</h4>
+          <h4 style="font-family:folklore; margin-top: 10px">Chase two girls, lose the one"</h4>
+		    <p style="font-size: 20px">In times of emotional instability, when triggered by things, particularly jealousy, I tend to experience what many would call "splitting". During these episodes, I tend to unintentionally lash out or seclude myself at or from my friends. The feeling where you can't handle your favorite person having anyone else as being their number one, the feeling where you feel like by hanging out with their other friends without you, they're betraying you, the all-or-nothing black-and-white thinking. It's not that I want to feel this way, it's painful for myself, and others, but it's not something I can control.</p>
+		    <p style="font-size: 20px">Although this may not be what Taylor intended writing these lyrics, that's what <i>I</i> felt, that's how I saw it, and related it to myself. <span style="font-family: folklore">"A friend to all is a friend to none"</span> corresponding to my irrational thoughts during the episodes, screaming that <i>"my FP is faking their love for me simply because they care for others"</i>.</p>
+		    <p style="font-size: 20px"><span style="font-family: folklore">"Chase two girls, lose the one"</span> represents the emotions I feel when I'm in an episode, when I'm insecure and unstable, the feeling that shouts <i>"You don't love me don't you? You're just gonna leave me. Why should I stay, I'm just bothering you. After all, you're enjoying your other friends more anyway."</i> to the ones I love most.</p>
+			</td>
+		</table>
+      </fieldset>
+      <fieldset>
+        <legend>1:28 - 1:34</legend>
+        <div class="field-row">
+        <table>
+        	<td>
+          <h4 style="font-family:folklore; margin-bottom: 5px">"I knew you,</h4>
+          <h4 style="font-family:folklore; margin-top: 10px; margin-bottom: 5px">your heatbeat on the High Line,</h4>
+          <h4 style="font-family:folklore;margin-top: 0px;">once in 20 lifetimes, I..."</h4>
+		    <p style="font-size: 20px">Every time I found myself a new "FP", I have always considered them to be special, irreplacable, and perfect for me, and my attachment issues definitely reflect that, at least somewhat. Wanting them to not ever leave you, because it feels <i>different</i>, it feels like this relationship is something you can really only get <span style="font-family: folklore">"once in 20 lifetimes"</span>, like a special phenomenon, a new high, a someone who is fit for you better than anyone else will or did.</p>
+		    
+			</td>
+		</table>
+      </fieldset>
+      <fieldset>
+        <legend>2:02 - 2:10</legend>
+        <div class="field-row">
+        <table>
+        	<td>
+          <h4 style="font-family:folklore; margin-bottom: 5px">"To kiss in cars and downtown bars,</h4>
+          <h4 style="font-family:folklore; margin-top: 10px">was all we needed."</h4>
+		    <p style="font-size: 20px">Back when I was with my ex-FP (and the ones before them), it always felt like they were the missing piece in my life, they're what I have always needed, they're my only source of fulfillment. It really did feel like my life was revolving around <i>them</i> and nothing else, it felt like nothing mattered as long as I had them around. These lyrics described those moments wonderfully for me, that in the moment at least, <span style="font-family: folklore">"to kiss in cars and downtown bars, was all we needed"</span>.</p>
+		    <p style="font-size: 20px">The way how the lyric was written in past tense does strike a resemblance to how the experience of reminiscing amid ecstatic memories of the forgone past. That although the feelings did <i>use</i> to be there, it no longer is, it <span style="font-family: folklore">"was all we needed"</span> but no longer is.</p>
+		    
+			</td>
+		</table>
+      </fieldset>
+      <fieldset>
+        <legend>2:10 - 2:18</legend>
+        <div class="field-row">
+        <table>
+        	<td>
+          <h4 style="font-family:folklore; margin-bottom: 5px">"You drew stars around my scars,</h4>
+          <h4 style="font-family:folklore; margin-top: 10px">but now I'm bleeding."</h4>
+		    <p style="font-size: 20px">This is honestly one of the lyrics that stuck out to me more in this track. For me, I've intepreted these lines in regard to myself in two different ways - one figurative, and one literal. This aspect is probably what contributes to what makes this lyric specifically so special to me in the song, how it's relatable to me even when seen from multiple perspectives.</p>
+		    <p style="font-size: 20px">In a way, I've interpreted <span style="font-family:folklore">"You drew stars around my scars,"</span> as those who care about me, taking care of me when I'm at my lows, caring about my emotional scars and comforting me through it. In contrast, the latter <span style="font-family: folklore">"but now I'm bleeding."</span> feels like the infinitely repeating cycle of suffering, and the constant need for support - that no matter how much people help you, you'll still be struggling. Another way I've interpreted that second line is that feeling of pain or emptiness after the ones who used to love and care for you, eventually leaves you.</p>
+		    <details style="margin-left: 10px; margin-right: 10px">
+  				<summary style="font-size: 20px"><b>[CONTENT WARNING]:</b> <i>The following section contains references to self-harm. Click on this text to proceed.</i></summary>
+  				<p style="font-size: 20px">Although this lyric is obviously meant to be understood in a more figurative sense, the literal meaning of which seem to also align with my experiences as well. Struggling with self-harm, the second line of the lyric also resembles the times I've relapsed due to something unwanted happening, even when I've had loved ones comfort and distract me. It's really unfortunate, it's not like I <i>want</i> to spend their efforts trying to comfort me, but it's not something I can control, and I guess that's what's made the lyrics so much more accurate for me personally.</p>
+			</details>
+		    </td>
+		</table>
+      </fieldset>
+      <fieldset>
+        <legend>2:19 - 2:26</legend>
+        <div class="field-row">
+        <table>
+        	<td>
+          <h4 style="font-family:folklore; margin-bottom: 5px">"'Cause I knew you,</h4>
+          <h4 style="font-family:folklore; margin-top: 10px; margin-bottom: 5px">steppin' on the last train,</h4>
+          <h4 style="font-family:folklore; margin-top: 10px">marked me like a bloodstain, I..."</h4>
+          	<p style="font-size: 20px">These lines were quite ambiguous, but I interpreted it as having a blissful relationship end, leaving behind broken memories and emotional scars. This lyric also does connect with my experiences, after my ex-FP left me, feeling like I was left alone to navigate through whatever life I had left at the time, empty like there was nothing to fill my soul with anymore, stained by the memories of the past I used to have with them, the past I no longer have, being reminded constantly that I've lost a person who was once so precious to me.</p>
+          	<p style="font-size: 20px">Listening to these lines specifically paints a vivid scene within my imagination. An analogical vision of a person who used to care about me, <span style="font-family:folklore">"steppin' on the last train,"</span> indicating there won't be another stop for the day, that I won't be able to chase after them, that they're gone from my life, permanently, as a result of myself.</p>
+          	<p style="font-size: 20px"><i>"As the subway door closes, the metro speeding off, the reality of the situation starts to sink in"</i>, the reality of what happened, the reality that a person who I thought I won't ever be able to live without, is now gone. Memories of all which happened during our months together, all the shared laughs and cries, it's all gone - <span style="font-family: folklore">"marking me like a bloodstain"</span>, unsure when I will finally be able to wash it off, and move on...</p>
+			</td>
+		</table>
+      </fieldset>
+      <fieldset>
+        <legend>2:27 - 2:33</legend>
+        <div class="field-row">
+        <table>
+        	<td>
+          <h4 style="font-family:folklore; margin-bottom: 5px">"I knew you,</h4>
+          <h4 style="font-family:folklore; margin-top: 10px; margin-bottom: 5px">tried to change the ending,</h4>
+          <h4 style="font-family:folklore; margin-top: 10px">Peter losing Wendy, I..."</h4>
+          	<p style="font-size:20px">Unlike the previous lyrics, where the <span style="font-family: folklore">"you"</span> in question aligns with other people, I felt like you <span style="font-family:folklore">"you"</span> here matches better with myself and <i>my</i> attachment issues. I've always had quite noticeable attachment issues with my friends which developed early on in childhood as a defense mechanism. I've always worried about my friends leaving me, try to "fix" things if I see anything that might be indicative of a relationship ending, even if it wasn't the case - I couldn't really control it either way though.</p>
+          	<p style="font-size: 20px">There's a few moments that this lyric reminds me of, but the most prominent one being when my relationship with my latest ex-FP was starting deteriorate and nearing its end. <span style="font-family:folklore">"Tried to change the ending"</span>, was me holding onto whatever crumbs left of the friendship that was clearly already nearing its end. Like chasing after a train after the conducter has already announced its next stop. Maybe that was what made it worse, but it's not like I got to choose what I felt.</p>
+          	<p style="font-size:20px">Like <span style="font-family:folklore">"Peter </span><i>[<span style="font-family:folklore">Pan</span>]</i><span style="font-family:folklore"> losing Wendy"</span>, it felt heartbreaking. The emotional highs of what I have felt back then, the ones which I thought would last forever, contrasted by the reality, that it has just ended. Like a glass snowglobe dropped from the shelf, a tragedy where there's nobody to blame besides myself.</p>
+			</td>
+		</table>
+      </fieldset>
+      <fieldset>
+        <legend>2:48 - 2:57</legend>
+        <div class="field-row">
+        <table>
+        	<td>
+          <h4 style="font-family:folklore; margin-bottom: 5px">"But I knew you'd linger like a tattoo kiss,</h4>
+          <h4 style="font-family:folklore; margin-top: 10px; margin-bottom: 5px">I knew you'd haunt all of my what-ifs</h4>
+          <h4 style="font-family:folklore; margin-top: 10px">the smell of smoke would hang this long..."</h4>
+          	<p style="font-size: 20px">To let go of the past, to move on, it's a thing people have always struggled with following a break-up - platonic or otherwise. Being borderline, the struggle to move on has been more difficult and grueling for me, only wishing to one day - hopefully soon, but most likely not - no longer remember their name anymore, and no longer be affected by the memories of the past. At the time of writing, it has been over half a year since my latest ex-FP left me, and there's still no end in sight.</p>
+          	<p style="font-size: 20px">These lines reflect these lingering regrets and memories perfectly, another reason why this song hits with me so well. <span style="font-family: folklore">"I knew you'd haunt all of my what-ifs"</span> as how no matter how hard I try, every now and then, I will still be reminded of the past, of how I could've prevented it, what I shouldn't have done, as if it's haunting me and my thoughts inescapably.</p>
+			</td>
+		</table>
+      </fieldset>
+      <fieldset>
+        <legend>3:01 - 3:05</legend>
+        <div class="field-row">
+        <table>
+        	<td>
+          <h4 style="font-family:folklore">"I knew I'd curse you for the longest time..."</h4>
+          	<p style="font-size: 20px">This lyric is quite ambiguous to me as well, but I still somewhat relate to it, as in the experience of hearing the person who used to love you, and who you used to love, talk shit about you, wishing you a gruesom death, following a bad (platonic) break-up. Watching all of which play out behind your back, only being informed of which via under-the-table gossip, hurts, a lot, guilt-tripping yourself and constantly overthinking.</p>
+          	<p style="font-size: 20px">Once again, for me to relate to this, I also reversed the perspectives of this line too. The <span style="font-family: folklore">"I"</span> in <span style="font-family:folklore">"I'd curse you for the longest time"</span> associating with, not me, but rather, my ex-friends; referring to them cursing me out, wishing me dead. Dealing with this is extremely tough, and that's partially why this lyric also stuck with me as well, despite it not being about me, but rather the people who I used to care about (or at least my present image of them).</p>
+			</td>
+		</table>
+      </fieldset>
+      <fieldset>
+        <legend>3:33 - 3:47</legend>
+        <div class="field-row">
+        <table>
+        	<td>
+          <h4 style="font-family:folklore;margin-bottom: 5px">"And when I felt like I was an old cardigan</h4>
+          <h4 style="font-family:folklore;margin-top: 0px; margin-bottom: 5px">under someone's bed</h4>
+          <h4 style="font-family:folklore; margin-top: 0px">You put me on and said I was your favorite."</h4>
+		    <p style="font-size: 20px">Ending this emotional rollercoaster of a song with the same chorus, which - at least for me - represented the feeling of comfort that my ex-loved ones used to give, personally symbolises the remembrance of those past relationships, the now-broken tides of ups and downs, the blissful gatherings, which now have passed, permanently in the past. The slow, softening instrumentals during this part also further highlights the sadness and emotions of this feeling, wrapping up the song in a bittersweet (that's slightly more bitter) song in a nice 4-minute long packet.</p>
+			</td>
+		</table>
+      </fieldset>
+      <p style="font-size: 20px">This song has been my favorite for a long time, when I first got introduced to Taylor Swift, or hell, straight up introduced to music (with the exception of video game OSTs) in general. The emotions packed in this song pretty much explains why that is the case for me, alongside how easy it was to find this song starting out as a music fan - with it being Taylor's 5th most popular song on Spotify at the time of writing. It truly has a place in my heart alongside some other trakcs in this album as well as other albums.</p>
+      
+    </article>
+	<article role="tabpanel" hidden id="mytearsricochet">
+    	<h2 style="font-family:folklore; margin: 2px 5px">my tears ricochet</h2><p style="font-size: 20px">
+      	<p style="font-size: 20px"><span style="font-family: folklore">my tears ricochet</span> is the fifth track listed in the <span style="font-family:folklore">folklore</span> album. It has been described by many fans as the crème de la crème of <span style="font-family:folklore">foklore</span>, and personally, I'd have to agree. Taylor starts the song off with angelic, divine singing, later accompanied by a slow, soft, sorrowing voice, bringing out the raw emotions one has while listening, with the calming, angelic, melancholic tone maintaining throughout the song. Describing this audibly heavenly song as anything less than absolute <i>peak</i> would be doing it injustice. I cannot put in words how staggeringly majestic <span style="font-family:folklore">my tears ricochet</span> is, it is easily the best song in <span style="font-family:folklore">folklore</span> and definitely one of the best songs I've heard.</p>
+      	<fieldset>
+        <legend>0:00 - 0:36</legend>
+        <div class="field-row">
+        <table>
+        	<td>
+          <h4 style="font-family:folklore; margin-bottom: 5px">"We gather here, we line up, weepin' in a sunlit room,</h4>
+          <h4 style="font-family:folklore; margin-top: 10px">and if I'm on fire, you'll be made of ashes too."</h4>
+		    <p style="font-size: 20px">[placeholder]</p>
+			</td>
+		</table>
+      </fieldset>
+    </article>
+    
+    <article role="tabpanel" hidden id="thelastgreatamericandynasty">
+    	<h2 style="font-family:folklore; margin: 2px 5px">the last great american dynasty</h2><p style="font-size: 20px">
+      <img style="width: 100%"
+        src="data:image/jpeg;base64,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" />
+    </article>
+
+    <article role="tabpanel" hidden id="food">
+      <p>
+        You create the content for each tab by using an <code>article</code> tag.
+      </p>
+      <iframe width="100%" height="200" src="https://www.youtube.com/embed/TODJBQ0tnow" frameborder="0"
+        allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen></iframe>
+    </article>
+    
+  </div>
+		</td>
+		
+		<td style="vertical-align: top"><div class="background">
+		  <div class="window glass active" style="width: 280px;">
+		    <div class="title-bar">
+		      <div class="title-bar-text">Media Player</div>
+		      <div class="title-bar-controls">
+		        <button aria-label="Minimize"></button>
+		        <button aria-label="Close"></button>
+		      </div>
+		    </div>
+		    <div class="window-body has-space">
+		    <table style="width: 100%; text-align:center">
+		    	<td>
+		      <img src="https://file.garden/Z1rkYOKl12fQ7vD8/img/Taylor_Swift_-_Folklore.png" style="display: relative; margin: 0 auto auto">
+		      
+		      <p style="font-size: 18px">Album: <span style="font-family:folklore">folklore</span></p>
+		      <p style="font-size: 18px">Artist: <i>Taylor Swift</i></p>
+		      <p style="font-size: 18px">Release date: <i>24 Jul 2020</i></p>
+		      <p style="font-size: 18px">Genres: <i>indie folk; alternative rock; electro-folk; chamber pop; indietronica</i></p>
+		      <hr>
+		      <marquee><h4 id="currentlyPlaying">Loading song...</h4></marquee>
+		      <div class="field-row" style="max-width: 300px">
+				  <label id="currentTime">0:00</label>
+				  <input id="timeBar" type="range" min="0" max="60" value="0" disabled>
+				  <label id="maxTime">0:00</label>
+				</div>
+				<script>
+					let trackNo = 1;
+					let playingStatus = false;
+					var musicInterval;
+					musicInterval = setInterval(() => {
+						document.getElementById("currentTime").innerHTML = Math.floor(Math.round(document.getElementById("musicAudio").currentTime)/60) + ":" + ("0"+(Math.round(document.getElementById("musicAudio").currentTime) - Math.floor(Math.round(document.getElementById("musicAudio").currentTime)/60)*60)).slice(-2);
+						document.getElementById("timeBar").value = Math.floor(document.getElementById("musicAudio").currentTime);
+						document.getElementById("timeBar").max = Math.round(document.getElementById("musicAudio").duration);
+					}, 50)
+					function nextSong(){
+						if (trackNo < 17){
+							trackNo += 1;
+						}else{
+							trackNo = 1;
+						}
+						updateData();
+						document.getElementById("musicAudio").play()
+					}
+					function prevSong(){
+						if (trackNo > 1){
+							trackNo -= 1;
+						}else{
+							trackNo = 17;
+						}
+						updateData();
+						document.getElementById("musicAudio").play()
+					}
+					function playPause(){
+						if(playingStatus == false){
+							playingStatus = true;
+							document.getElementById("musicAudio").play()
+						}else{
+							playingStatus = false;
+							document.getElementById("musicAudio").pause()
+						}
+					}
+					
+					function updateData(){
+						if(trackNo == 1){
+							document.getElementById("currentlyPlaying").innerHTML = "01. the 1 - Taylor Swift";
+							document.getElementById("maxTime").innerHTML = "3:30";
+							document.getElementById("musicAudio").src = "https://files.catbox.moe/njsrie.mp3"
+						}else if(trackNo == 2){
+							document.getElementById("currentlyPlaying").innerHTML = "02. cardigan - Taylor Swift";
+							document.getElementById("maxTime").innerHTML = "3:59";
+							document.getElementById("musicAudio").src = "https://file.garden/Z1rkYOKl12fQ7vD8/audio/folkloreTaylor/cardigan.mp3";
+						}else if(trackNo == 3){
+							document.getElementById("currentlyPlaying").innerHTML = "03. the last great american dynasty - Taylor Swift";
+							document.getElementById("maxTime").innerHTML = "3:50";
+							document.getElementById("musicAudio").src = "https://files.catbox.moe/m7qyw5.mp3";
+						}else if(trackNo == 4){
+							document.getElementById("currentlyPlaying").innerHTML = "04. exile (feat. Bon Iver) - Taylor Swift";
+							document.getElementById("maxTime").innerHTML = "4:45";
+							document.getElementById("musicAudio").src = "https://files.catbox.moe/gb3qwx.mp3";
+						}else if(trackNo == 5){
+							document.getElementById("currentlyPlaying").innerHTML = "05. my tears ricochet - Taylor Swift";
+							document.getElementById("maxTime").innerHTML = "4:15";
+							document.getElementById("musicAudio").src = "https://file.garden/Z1rkYOKl12fQ7vD8/audio/folkloreTaylor/my%20tears%20ricochet.wav";
+						}else if(trackNo == 6){
+							document.getElementById("currentlyPlaying").innerHTML = "06. mirrorball - Taylor Swift";
+							document.getElementById("maxTime").innerHTML = "3:28";
+							document.getElementById("musicAudio").src = "https://files.catbox.moe/ewo6f4.mp3";
+						}else if(trackNo == 7){
+							document.getElementById("currentlyPlaying").innerHTML = "07. seven - Taylor Swift";
+							document.getElementById("maxTime").innerHTML = "3:28";
+							document.getElementById("musicAudio").src = "https://files.catbox.moe/w15vzu.mp3";
+						}else if(trackNo == 8){
+							document.getElementById("currentlyPlaying").innerHTML = "08. august - Taylor Swift";
+							document.getElementById("maxTime").innerHTML = "4:21";
+							document.getElementById("musicAudio").src = "https://files.catbox.moe/7txmke.mp3";
+						}else if(trackNo == 9){
+							document.getElementById("currentlyPlaying").innerHTML = "09. this is me trying - Taylor Swift";
+							document.getElementById("maxTime").innerHTML = "3:15";
+							document.getElementById("musicAudio").src = "https://files.catbox.moe/cw1719.mp3";
+						}else if(trackNo == 10){
+							document.getElementById("currentlyPlaying").innerHTML = "10. illicit affairs - Taylor Swift";
+							document.getElementById("maxTime").innerHTML = "3:10";
+							document.getElementById("musicAudio").src = "https://files.catbox.moe/kfeupu.mp3"
+						}else if(trackNo == 11){
+							document.getElementById("currentlyPlaying").innerHTML = "11. invisible string - Taylor Swift";
+							document.getElementById("maxTime").innerHTML = "4:12";
+							document.getElementById("musicAudio").src = "https://files.catbox.moe/fa16eq.mp3";
+						}else if(trackNo == 12){
+							document.getElementById("currentlyPlaying").innerHTML = "12. mad woman - Taylor Swift";
+							document.getElementById("maxTime").innerHTML = "3:57";
+							document.getElementById("musicAudio").src = "https://files.catbox.moe/x3q190.mp3";
+						}else if(trackNo == 13){
+							document.getElementById("currentlyPlaying").innerHTML = "13. epiphany - Taylor Swift";
+							document.getElementById("maxTime").innerHTML = "4:49";
+							document.getElementById("musicAudio").src = "https://files.catbox.moe/84r426.mp3";
+						}else if(trackNo == 14){
+							document.getElementById("currentlyPlaying").innerHTML = "14. betty - Taylor Swift";
+							document.getElementById("maxTime").innerHTML = "4:54";
+							document.getElementById("musicAudio").src = "https://files.catbox.moe/owszsx.mp3";
+						}else if(trackNo == 15){
+							document.getElementById("currentlyPlaying").innerHTML = "15. peace - Taylor Swift";
+							document.getElementById("maxTime").innerHTML = "3:54";
+							document.getElementById("musicAudio").src = "https://files.catbox.moe/pzh44b.mp3";
+						}else if(trackNo == 16){
+							document.getElementById("currentlyPlaying").innerHTML = "16. hoax - Taylor Swift";
+							document.getElementById("maxTime").innerHTML = "3:40";
+							document.getElementById("musicAudio").src = "https://files.catbox.moe/s2l4eb.mp3";
+						}else if(trackNo == 17){
+							document.getElementById("currentlyPlaying").innerHTML = "17. the lakes - bonus track - Taylor Swift";
+							document.getElementById("maxTime").innerHTML = "3:31";
+							document.getElementById("musicAudio").src = "https://files.catbox.moe/w9rnde.mp3";
+						}else{
+							document.getElementById("currentlyPlaying").innerHTML = "Loading track...";
+							document.getElementById("maxTime").innerHTML = "0:00";
+						}
+						document.getElementById("musicAudio").currentTime = 0;
+					}
+					updateData();
+				</script>
+				<table>
+					<audio src="https://files.catbox.moe/njsrie.mp3" id="musicAudio"></audio>
+					<tr><button onclick="prevSong()" style="font-size:23px">⏮</button><button onclick="playPause()" style="font-size:23px">⏯</button><button onclick="nextSong()" style="font-size:23px">⏭</button></tr>
+				</table>
+				<br>
+		      <hr>
+		      <p style="font-size: 19px"><b>Tracklist:</b></p>
+		      <p style="font-size: 17px">01. <span style="font-family:folklore">the 1</span></p>
+		      <p style="font-size: 17px">02. <span style="font-family:folklore">cardigan</span></p>
+		      <p style="font-size: 17px">03. <span style="font-family:folklore">the last great american dynasty</span></p>
+		      <p style="font-size: 17px">04. <span style="font-family:folklore">exile</span> <i>(ft. Bon Iver)</i></p>
+		      <p style="font-size: 17px">05. <span style="font-family:folklore">my tears ricochet</span></p>
+		      <p style="font-size: 17px">06. <span style="font-family:folklore">mirrorball</span></p>
+		      <p style="font-size: 17px">07. <span style="font-family:folklore">seven</span></p>
+		      <p style="font-size: 17px">08. <span style="font-family:folklore">august</span></p>
+		      <p style="font-size: 17px">09. <span style="font-family:folklore">this is me trying</span></p>
+		      <p style="font-size: 17px">10. <span style="font-family:folklore">illicit affairs</span></p>
+		      <p style="font-size: 17px">11. <span style="font-family:folklore">invisible string</span></p>
+		      <p style="font-size: 17px">12. <span style="font-family:folklore">mad woman</span></p>
+		      <p style="font-size: 17px">13. <span style="font-family:folklore">epiphany</span></p>
+		      <p style="font-size: 17px">14. <span style="font-family:folklore">betty</span></p>
+		      <p style="font-size: 17px">15. <span style="font-family:folklore">peace</span></p>
+		      <p style="font-size: 17px">16. <span style="font-family:folklore">hoax</span></p>
+		      <p style="font-size: 17px">17. <span style="font-family:folklore">the lakes</span></p>
+		      </td>
+		     </table>
+		    </div>
+		  </div>
+		</div></td>
+		</table>
+		<script>
+        // JavaScript to handle tab switching
+        const tabs = document.querySelectorAll('button[role="tab"]');
+        const panels = document.querySelectorAll('article[role="tabpanel"]');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', (event) => {
+                // Hide all panels
+                panels.forEach(panel => panel.hidden = true);
+
+                // Deactivate all tabs
+                tabs.forEach(t => t.setAttribute('aria-selected', 'false'));
+
+                // Show the clicked tab's panel
+                const panel = document.getElementById(tab.getAttribute('aria-controls'));
+                panel.hidden = false;
+
+                // Activate the clicked tab
+                tab.setAttribute('aria-selected', 'true');
+            });
+        });
+    </script>
+
+    </body>
+</html>

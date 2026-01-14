@@ -1,0 +1,21 @@
+body {
+	background-image: url("https://sadhost.neocities.org/images/tiles/water2.webp");
+	text-align: center;
+	font-family:"bbbouquet";
+}
+
+@font-face {
+	font-family: "bbbouquet";
+	src: url("/img/BBBouquet-Regular.otf");
+}
+
+@font-face {
+	font-family: "bbbouquet-bold";
+	src: url("/img/BBBouquet-Bold.otf");
+}
+
+@font-face {
+	font-family: "oswald";
+	src: url("/img/Oswald-Light.ttf");
+	
+}

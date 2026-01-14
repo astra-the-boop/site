@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>~/Users/astra.celestine/photos.app</title>
+        <style>
+        
+        
+        	@font-face {
+        		font-family: "lcd";
+        		src: url("https://file.garden/Z1rkYOKl12fQ7vD8/font/fonts-DSEG_v046/DSEG7-Modern/DSEG7Modern-BoldItalic.woff");
+        	}
+        	@font-face{
+            font-family: "lcd-matrix";
+            src: url("https://file.garden/Z1rkYOKl12fQ7vD8/font/LEDCalculator.ttf");
+            }
+        	@font-face {
+			    font-family: "ChicagoFLF";
+			    src: url('/img/ChicagoFLF.ttf');
+			}
+			@font-face {
+				font-family: "lcd-matrix-backup";
+				src: url('/img/DotGothic16-Regular.ttf');
+			}
+        	
+            .crt::before {
+                content: " ";
+                display: block;
+                position: fixed;
+                top: 0;
+                left: 0;
+                bottom: 0;
+                right: 0;
+                background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+                z-index:10;
+                background-size: 100% 2px, 3px 100%;
+                pointer-events: none;
+            }
+
+            @keyframes flicker {
+                0% { opacity: 0.27861; }
+                5% { opacity: 0.34769; }
+                10% { opacity: 0.23604; }
+                15% { opacity: 0.10626; }
+                20% { opacity: 0.18128; }
+                25% { opacity: 0.10626; }
+                30% { opacity: 0.18128; }
+                35% { opacity: 0.23604; }
+            }
+
+            .crt::after {
+                content: " ";
+                display: block;
+                position: fixed;
+                top: 0;
+                left: 0;
+                bottom: 0;
+                right: 0;
+                background: rgba(18, 16, 16, 0.1);
+                opacity: 0;
+                z-index: 50;
+                pointer-events: none;
+                animation: flicker 0.15s infinite;
+                
+                /* apply a natural box layout model to all elements */
+			
+				/*! system.css v0.1.11 - https://github.com/sakofchit/system.css */
+
+				/* Font Faces */
+				@font-face {
+				  font-family: Chicago;
+				  src: url(ChicagoFLF.woff) format("woff");
+				  src: url(ChicagoFLF.woff2) format("woff2");
+				}
+				
+				@font-face {
+				  font-family: Monaco;
+				  src: url(monaco.woff) format("woff");
+				  src: url(monaco.woff2) format("woff2");
+				}
+				
+				@font-face {
+				  font-family: Chicago_12;
+				  src: url(ChiKareGo2.woff) format("woff");
+				  src: url(ChiKareGo2.woff2) format("woff2");
+				}
+				
+				@font-face {
+				  font-family: Geneva_9;
+				  src: url(FindersKeepers.woff) format("woff");
+				  src: url(FindersKeepers.woff2) format("woff2");
+				}
+				
+				
+
+        </style>
+        
+
+    </head>
+    
+    <body style="background-image: url('https://file.garden/Z1rkYOKl12fQ7vD8/img/Stars.gif')">
+    	<div id="listening" style="min-width: 70px; max-width:70px;min-height: 60px; max-height:60px; overflow-y:disabled;background-color: #1b3312; position: absolute; margin-left: 172px;margin-top: 83px; font-family:lcd-matrix, lcd-matrix-backup; color:#3ce84b">
+    		
+    	</div>
+    	<!-- https://files.catbox.moe/rcxtj8.png -->
+    	<img src="https://file.garden/Z1rkYOKl12fQ7vD8/img/wz6dnk.png" style="display:none">
+    	<a href="/resources/webmaster"><img id="floppy-webresources" src="https://file.garden/Z1rkYOKl12fQ7vD8/img/Illustration4%20copy.png" style="position:absolute; height: 150px; margin-top: 600px;image-rendering:pixelated;margin-left: -700px; z-index: 119;rotate:-3deg"></a>
+    	<a href="/about-me/new.html"><img id="floppy-abtme" src="https://file.garden/Z1rkYOKl12fQ7vD8/img/Illustration4.png" style="position:absolute; height: 150px; margin-top: 600px;image-rendering:pixelated;margin-left: -500px; z-index: 118;rotate:-1deg"></a>
+    	<a href="/home/new.html"><img id="floppy-home" src="https://file.garden/Z1rkYOKl12fQ7vD8/img/Illustration4%20copy%202.png" style="position:absolute; height: 150px; margin-top: 600px;image-rendering:pixelated;margin-left: -300px; z-index: 119;rotate:5deg"></a>
+    	<a href="/links/new.html"><img id="floppy-links" src="https://file.garden/Z1rkYOKl12fQ7vD8/img/Illustration4%20copy%203.png" style="position:absolute; height: 150px; margin-top: 600px;image-rendering:pixelated;margin-left: -300px; z-index: 119;rotate:-3deg"></a>
+    	<img id="floppy-back" onclick="floppybackclicked()" src="https://file.garden/Z1rkYOKl12fQ7vD8/img/Illustration5.png" style="position:absolute; height: 120px; margin-top: 600px;image-rendering:pixelated;margin-left: -500px; z-index: 119;rotate:-5deg">
+    	<div style="min-width: 210px; max-width:210px;min-height: 60px; max-height:60px; overflow-y:disabled;background-color: #1b3312; position: absolute; margin-left: 120px;margin-top: 153px; font-family:lcd">
+    		<p style="font-family: 'lcd-matrix',lcd-matrix-backup; margin-left: 6px; color: #3ce84b; margin-top: 6px;margin-bottom: 0px; font-size: 16px">UTC+07 | Hanoi, VN</p>
+    		<h3 style="margin-left: -1px; color: #3ce84b; margin-top: 5px"><span id="hr">69</span>:<span id="min">42</span>:<span id="sec">00</span> <span style="font-family: 'lcd-matrix',lcd-matrix-backup; margin-left: 2px; color: #3ce84b; margin-top: 1px;font-size: 12px; margin-bottom: 1px"><span id="weekday">Sun</span>,<span id="date">00</span> <span id="mo">Dec</span> <span id="yr">00</span></span></h3>
+    	</div>
+    	<div style="min-width: 220px; max-width:220px;min-height: 320px; max-height:320px; overflow-y: scroll; text-align: center;background-color: #a39c7c; position: absolute; margin-left: 120px;margin-top: 260px; font-family:lcd-matrix">
+    	</div>
+    	
+    	<div style="min-width: 637px; max-width:637px;min-height: 497px; max-height:497px; overflow-y:scroll;background-color: pink; position: absolute; margin-left: 497px;margin-top: 110px; font-family: ChicagoFLF">
+    		
+    		<br><h1 style="margin-left: 30px">Photography</h1>
+				 <div>
+				 	<button class="command_button" 
+												    style="position: absolute;
+												    margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-top: 0px;
+												           margin-left: 80px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 30px"
+												    
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    ⏮ 
+												</button>
+					<button class="command_button" 
+												    style="position: absolute;
+												    margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-top: 0px;
+												           margin-left: 500px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           transform: scaleX(-1);
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 30px"
+												    
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    ⏮ 
+												</button>
+				 	<button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-top: 10px;
+												           margin-left: 30px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onclick="filmleft()"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    <img src="https://file.garden/Z1rkYOKl12fQ7vD8/img/leftroll.png" style="image-rendering: pixelated; width: 80px">
+												</button>
+												
+					<div id="content" class="content" style="position: absolute;z-index: 2;font-size: 12px;font-weight: normal;width: 350px;margin: -140px auto auto 130px;border: 1px solid #111;background: #ccc;box-shadow:1px 2px #111,inset 1px 1px 0px 0px #fff,inset -1px -1px 0px 0px #999;">
+				    <div class="control-box close-box" style="position: absolute;top: 3px;padding: 1px;background-color: #222;box-shadow:inset -1px -1px 0px 0px #fff,inset 1px 1px 0px 0px #888;left: 4px;"><a class="control-box-inner" style="display: block;        height: 12px;width: 12px;background-image:linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);border: 1px solid #222;box-shadow:inset 1px 1px 0px 0px #ccc,inset -1px -1px 0px 0px #888;text-indent: -99999em;"></a></div>			   
+				    <div class="control-box zoom-box" style="position: absolute;top: 3px;padding: 1px;background-color: #222;box-shadow:inset -1px -1px 0px 0px #fff,inset 1px 1px 0px 0px #888;right: 20px;"><div class="control-box-inner"><div class="zoom-box-inner" style="height: 12px;width: 12px;background-image:linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);border: 1px solid #222;box-shadow:inset 1px 1px 0px 0px #ccc,inset -1px -1px 0px 0px #888;text-indent: -99999em;display: block"></div></div></div>			    
+				    <div class="control-box windowshade-box" style="position: absolute;top: 3px;padding: 1px;background-color: #222;box-shadow:inset -1px -1px 0px 0px #fff,inset 1px 1px 0px 0px #888;right: 4px;"><div class="control-box-inner" style="display: block;        height: 12px;width: 12px;background-image:linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);border: 1px solid #222;box-shadow:inset 1px 1px 0px 0px #ccc,inset -1px -1px 0px 0px #888;text-indent: -99999em;"><div class="windowshade-box-inner" style="margin-top: 3px;height: 3px;border-top: 1px solid #000;border-bottom: 1px solid #000;"></div></div></div>			    
+				    <h1 class="title" style="width: 100%;text-align: center;font-size: inherit;font-weight: inherit;padding: 1px 0;background-size: 3px 2px;margin: 0 0 0 0;">Select eon</h1>			    <div class="inner" style="margin: 2px 4px 4px 4px;border: 1px solid #111;background-color: #ddd;box-shadow:-1px -1px 0px 0px #999,1px 1px 0px 0px #fff,inset 1px 1px 0px 0px #fff,inset -1px -1px 0px 0px #999; overflow:hidden">			    	<br>			      
+				    	<button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-bottom: 5px;
+												           margin-left: 120px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    Show all film rolls
+												</button>
+						<img src="https://file.garden/Z1rkYOKl12fQ7vD8/img/askllkjdaszljkadfjnda%20copy.png" style="height: 80px; image-rendering:pixelated">
+				    </div>
+				 </div>								
+												
+					<button class="command_button" 
+												    style="margin-left: 30px
+												    		height: 22px;
+												           background-color: #dedede;
+												           display: inline-block;
+												           margin-top: 50px;
+												           margin-left: 370px;
+												           border-radius: 3px;
+												           border: 1px solid #000;
+												           transform: scaleX(-1);
+												           box-shadow: inset -1px -1px 0px 0px #777,
+												                       inset -2px -2px 0px 0px #aaa,
+												                       inset 1px 1px 0px 0px #ddd,
+												                       inset 2px 2px 0px 0px #fff;
+												           font-family: ChicagoFLF;font-size: 10px"
+												    onclick="filmright()"
+												    onmouseover="buttonHover.call(this)"
+												    onmousedown="buttonActive.call(this)"
+												    onmouseup="buttonInactive.call(this)"
+												    onmouseout="this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff';">
+												    <img src="https://file.garden/Z1rkYOKl12fQ7vD8/img/leftroll.png" style="image-rendering: pixelated; width: 80px">
+												</button>
+				 </div>
+				 
+				 <div id="content" class="content" style="position: absolute;z-index: 2;font-size: 12px;font-weight: normal;width: 610px;margin: 20px auto auto 10px;border: 1px solid #111;background: #ccc;box-shadow:1px 2px #111,inset 1px 1px 0px 0px #fff,inset -1px -1px 0px 0px #999;">
+				    <div class="control-box close-box" style="position: absolute;top: 3px;padding: 1px;background-color: #222;box-shadow:inset -1px -1px 0px 0px #fff,inset 1px 1px 0px 0px #888;left: 4px;"><a class="control-box-inner" style="display: block;        height: 12px;width: 12px;background-image:linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);border: 1px solid #222;box-shadow:inset 1px 1px 0px 0px #ccc,inset -1px -1px 0px 0px #888;text-indent: -99999em;"></a></div>			   
+				    <div class="control-box zoom-box" style="position: absolute;top: 3px;padding: 1px;background-color: #222;box-shadow:inset -1px -1px 0px 0px #fff,inset 1px 1px 0px 0px #888;right: 20px;"><div class="control-box-inner"><div class="zoom-box-inner" style="height: 12px;width: 12px;background-image:linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);border: 1px solid #222;box-shadow:inset 1px 1px 0px 0px #ccc,inset -1px -1px 0px 0px #888;text-indent: -99999em;display: block"></div></div></div>			    
+				    <div class="control-box windowshade-box" style="position: absolute;top: 3px;padding: 1px;background-color: #222;box-shadow:inset -1px -1px 0px 0px #fff,inset 1px 1px 0px 0px #888;right: 4px;"><div class="control-box-inner" style="display: block;        height: 12px;width: 12px;background-image:linear-gradient(to bottom right, #999, #aaa, #bbb, #ccc, #ddd, #eee, #fff);border: 1px solid #222;box-shadow:inset 1px 1px 0px 0px #ccc,inset -1px -1px 0px 0px #888;text-indent: -99999em;"><div class="windowshade-box-inner" style="margin-top: 3px;height: 3px;border-top: 1px solid #000;border-bottom: 1px solid #000;"></div></div></div>			    
+				    <h1 class="title" style="width: 100%;text-align: center;font-size: inherit;font-weight: inherit;padding: 1px 0;background-size: 3px 2px;margin: 0 0 0 0;">Maps - Location taken</h1>			    <div class="inner" style="margin: 2px 4px 4px 4px;border: 1px solid #111;background-color: #ddd;box-shadow:-1px -1px 0px 0px #999,1px 1px 0px 0px #fff,inset 1px 1px 0px 0px #fff,inset -1px -1px 0px 0px #999;filter: grayscale(100%) contrast(120%) brightness(150%)">			    	<br>			      
+						<iframe id="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d712464.5171357798!2d105.20171206376439!3d20.990779402311976!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135008e13800a29%3A0x2987e416210b90d!2sHanoi%2C%20Vietnam!5e1!3m2!1sen!2s!4v1737173794624!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+				    </div>
+				 </div>
+    	</div>
+    	<img src="https://file.garden/Z1rkYOKl12fQ7vD8/img/Illustration2.png" style="position:absolute; height: 900px; margin-bottom:-10px;image-rendering:pixelated;pointer-events:none; z-index: 99">
+        <img src="https://file.garden/Z1rkYOKl12fQ7vD8/img/Screenshot%202024-12-06%20at%2021.02.28.png" style="position:absolute; height: 900px; margin-bottom:-10px;image-rendering:pixelated;pointer-events:none;margin-left: 360px; z-index: 99">
+        <div class="crt" id="macDisplay" style=""></div>
+        <table onclick="floppyholderclicked()" id="floppyholder" style="width: 400px; z-index: 105;height: 300px; z-index:101; position: absolute; left: 10px;margin-top: 600px; cursor: crosshair"></table>
+        
+        <div id="polaroid" style="height: 500px; position: absolute; z-index: 999; margin-left: 1200px;margin-top: 70px; rotate: 10deg;image-rendering: pixelated">
+        	<a id="link" href="https://file.garden/Z1rkYOKl12fQ7vD8/photography/2024%20%2B%202025-h1/Kodak%20Gold%20200.jpg" target="_blank"><img id="pic" src="https://file.garden/Z1rkYOKl12fQ7vD8/photography/2024%20%2B%202025-h1/Kodak%20Gold%20200.jpg" style="position: absolute;z-index: 10; width: 60%; margin-top: 20px;margin-left: 20%; margin-right: 20%;border: solid 5px #9e8f70"></a>
+        <img src="https://file.garden/Z1rkYOKl12fQ7vD8/img/polarie.png" style="height: 500px; image-rendering: pixelated">
+        <div id="text" style="display: absolute; margin-top: -130px;margin-left: 30px;  font-family: Bradley Hand; font-size: 17px; max-width: 365px">
+        	<p style="margin-bottom: 2px">"Tree"</p><p style="margin-top: 2px;margin-bottom: 2px">Taken: Winter 2024</p><p style="margin-top: 2px;margin-bottom: 2px">Specs: 35mm Kodak Gold 200ISO - Kodak Ektar H35N</p>
+        </div>
+        </div>
+        <div id="filmroll" style="max-width: 10000px;min-width: 10000px; min-height: 300px;max-height: 300px; margin-left: 100px; z-index: 110;margin-top: 400px; position:absolute; overflow:hidden">
+        	<img src="https://file.garden/Z1rkYOKl12fQ7vD8/img/asdasd.png" style="image-rendering:pixelated; height: 300px; z-index: 99; position:absolute;margin-left: -15px">
+        	<div id="filmreel">
+        		<img id="img4" onclick="displayPhotoInfo(3)" src="https://file.garden/Z1rkYOKl12fQ7vD8/photography/2024%20%2B%202025-h1/IMG_1537.jpeg"                                     style="position: absolute;z-index: 10; height: 140px; margin-top: 85px;margin-left: -320px; filter: sepia(90%)">
+        		<img id="img3" onclick="displayPhotoInfo(2)" src="https://file.garden/Z1rkYOKl12fQ7vD8/photography/2024%20%2B%202025-h1/A7AB2E89-279B-4F31-974C-021575354B83_1_105_c.jpeg" style="position: absolute;z-index: 10; height: 140px; margin-top: 85px;margin-left: -60px; filter: sepia(90%)">
+        		<img id="img2" onclick="displayPhotoInfo(1)" src="https://file.garden/Z1rkYOKl12fQ7vD8/photography/2024%20%2B%202025-h1/Kodak%20Gold%20200%20(1).jpg"                      style="position: absolute;z-index: 10; height: 140px; margin-top: 85px;margin-left: 30px; filter: sepia(90%)">
+        		<img id="img1" onclick="displayPhotoInfo(0)" src="https://file.garden/Z1rkYOKl12fQ7vD8/photography/2024%20%2B%202025-h1/Kodak%20Gold%20200.jpg"                            style="position: absolute;z-index: 10; height: 140px; margin-top: 85px;margin-left: 150px; filter: sepia(90%)">
+        	<img src="https://file.garden/Z1rkYOKl12fQ7vD8/img/askllkjdaszljkadfjnda.png" style="image-rendering:pixelated; height: 185px; z-index: 9; position: absolute; margin-top: 60px; margin-left: -11200px">
+        	</div>
+        </div>
+        <script>
+        	let interval9;
+			let interval0;
+        
+			function displayPhotoInfo(photoNo){
+				document.getElementById("pic").src = roll1[photoNo][1];
+				document.getElementById("pic").style.marginLeft = roll1[photoNo][3];
+				document.getElementById("pic").style.marginRight = roll1[photoNo][3];
+				document.getElementById("pic").style.width = roll1[photoNo][4];
+				document.getElementById("map").src = roll1[photoNo][2];
+				document.getElementById("text").innerHTML = roll1[photoNo][0];
+				document.getElementById("link").href = roll1[photoNo][1];
+			}        
+        
+        	let roll1 = [
+        		[`<p style="margin-bottom: 2px">"Tree"</p><p style="margin-top: 2px;margin-bottom: 2px">Taken: Winter 2024</p><p style="margin-top: 2px;margin-bottom: 2px">Specs: 35mm Kodak Gold 200ISO - Kodak Ektar H35N</p>`
+        		,"https://file.garden/Z1rkYOKl12fQ7vD8/photography/2024%20%2B%202025-h1/Kodak%20Gold%20200.jpg",
+        		"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d712464.5171357798!2d105.20171206376439!3d20.990779402311976!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135008e13800a29%3A0x2987e416210b90d!2sHanoi%2C%20Vietnam!5e1!3m2!1sen!2s!4v1737173794624!5m2!1sen!2s",
+        		"20%",
+        		"60%"],
+        		[`<p style="margin-bottom: 2px">"Convenient Store after Typhoon Yagi"</p><p style="margin-top: 2px;margin-bottom: 2px">Taken: 10 Sep 2024</p><p style="margin-top: 2px;margin-bottom: 2px">Specs: 35mm Kodak Gold 200ISO - Kodak Ektar H35N</p>`,
+        		"https://file.garden/Z1rkYOKl12fQ7vD8/photography/2024%20%2B%202025-h1/Kodak%20Gold%20200%20(1).jpg",
+        		"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d712464.5171357798!2d105.20171206376439!3d20.990779402311976!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135008e13800a29%3A0x2987e416210b90d!2sHanoi%2C%20Vietnam!5e1!3m2!1sen!2s!4v1737173794624!5m2!1sen!2s",
+        		"20%",
+        		"60%"],
+        		[`<p style="margin-bottom: 2px">"Everflowing City of Hanoi"</p><p style="margin-top: 2px;margin-bottom: 2px">Taken: 5:39PM 4 Aug 2024</p><p style="margin-top: 2px;margin-bottom: 2px">Specs: iPhone SE 2020</p>`,
+        		"https://file.garden/Z1rkYOKl12fQ7vD8/photography/2024%20%2B%202025-h1/A7AB2E89-279B-4F31-974C-021575354B83_1_105_c.jpeg",
+        		"https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d1050.0317981665298!2d105.81440226961114!3d20.999681998790134!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjDCsDU5JzU4LjkiTiAxMDXCsDQ4JzU0LjIiRQ!5e1!3m2!1sen!2s!4v1737222894908!5m2!1sen!2s",
+        		"25%",
+        		"50%"],
+        		[`<p style="margin-bottom: 2px">"Summer Urban Sunrise"</p><p style="margin-top: 2px;margin-bottom: 2px">Taken: 5:03AM 11 Jul 2024</p><p style="margin-top: 2px;margin-bottom: 2px">Specs: iPhone SE 2020</p>`,
+        		"https://file.garden/Z1rkYOKl12fQ7vD8/photography/2024%20%2B%202025-h1/IMG_1537.jpeg",
+        		"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d67213.6058829486!2d105.8170474944776!3d20.97396694918371!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ac398657c2ad%3A0xe0a5e23eaaed780!2sHo%C3%A0ng%20Mai%2C%20Hanoi%2C%20Vietnam!5e1!3m2!1sen!2s!4v1737179140541!5m2!1sen!2s",
+        		"5%",
+        		"90%"],
+        		
+        		]
+        
+        
+        	polaroidshow();
+        	function isDivisible(x, y){
+        		if(x%y==0){
+        			return true;
+        		}else{
+        			return false;
+        		}
+        	}
+        	
+        	function isLeap(year){
+        		if(isDivisible(year, 4) || isDivisible(year, 400)){
+        			return true;
+        		}else{
+        			return false;
+        		}
+        	}
+        	
+	      	function updateTime() {
+	      		var dateTime_now = new Date();
+				var dateTime_now_utc_str = dateTime_now.toString();
+				let localtimezonehr = Number(dateTime_now_utc_str.substring(29,31));
+				let localtimezoneFullhr = Number(dateTime_now_utc_str.substring(28,31));
+				let localtimezonemin = Number(dateTime_now_utc_str.substring(31,33));
+				let localhemisphere = dateTime_now_utc_str.substring(28,29);
+				
+				
+				let timeYearFull = Number(dateTime_now_utc_str.substring(11,15));
+				let timeMon = dateTime_now_utc_str.substring(4,7);
+				let timeDay = Number(dateTime_now_utc_str.substring(8,10));
+				let timeWeekday = dateTime_now_utc_str.substring(0,3);
+				let timehr = Number(dateTime_now_utc_str.substring(16,18));
+				let timeMin = Number(dateTime_now_utc_str.substring(19,21));
+				let timeSec = Number(dateTime_now_utc_str.substring(22,24));
+				
+				console.log(timeMon);
+				console.log(timeYearFull);
+				
+				const maxDaysReg = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+				const macDaysLeap = [31, 29, 31, 30 ,31, 30, 31, 31, 30 ,31, 30 ,31];
+				const weekdays = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+				const months = ["Jan", "Feb", "Mar", "Apr", "Jun", "Jul", "Aug", "Sep", "Nov", "Dec"]
+				
+				if((timehr + 24 - localtimezoneFullhr + 7)%24 < 10){
+					document.getElementById("hr").innerHTML = "0" + String((timehr + 24 - localtimezoneFullhr + 7)%24);
+				}else{
+					document.getElementById("hr").innerHTML = String((timehr + 24 - localtimezoneFullhr + 7)%24);
+				}
+				
+				if(timehr-localtimezoneFullhr+7 < 0){
+					if(timeDay - 1 < 0){
+						if(!isLeap(timeYearFull)){
+							document.getElementById("date").innerHTML = maxDaysReg[months.indexOf(timeMon) - 1];
+						}else{
+							document.getElementById("date").innerHTML = maxDaysLeap[months.indexOf(timeMon) - 1];
+						}
+						document.getElementById("mo").innerHTML = months[months.indexOf(timeMon) - 1];
+					}else{
+						if(timeDay - 1 < 10){
+							document.getElementById("date").innerHTML = "0" + String(timeDay - 1);
+						}
+						else{
+							document.getElementById("date").innerHTML = String(timeDay - 1);
+						}
+					}
+					document.getElementById("weekday").innerHTML = weekdays[weekdays.indexOf(String(timeWeekday)) - 1];
+				}else if(timehr-localtimezoneFullhr+7 > 24){
+					if(!isLeap(timeYearFull)){	
+						if(timeDay + 1 > maxDaysReg[months.indexOf(String(timeMon))]){
+							document.getElementById("mo").innerHTML = months[months.indexOf(timeMon) + 1];
+							document.getElementById("date").innerHTML = "01";
+						}else{
+							if(timeDay + 1 < 10){
+								document.getElementById("date").innerHTML = "0" + String(timeDay + 1);
+								}
+								else{
+									document.getElementById("date").innerHTML = String(timeDay + 1);
+								}
+						}
+					}else{
+						if(timeDay + 1 > maxDaysLeap[months.indexOf(String(timeMon))]){
+							document.getElementById("date").innerHTML = "01";
+							document.getElementById("mo").innerHTML = months[months.indexOf(timeMon) + 1];
+						}else{
+							if(timeDay + 1 < 10){
+								document.getElementById("date").innerHTML = "0" + String(timeDay + 1);
+								}
+								else{
+									document.getElementById("date").innerHTML = String(timeDay + 1);
+								}
+						}
+					}
+					document.getElementById("weekday").innerHTML = weekdays[weekdays.indexOf(String(timeWeekday)) + 1];
+				}else{
+					if(timeDay < 10){
+						document.getElementById("date").innerHTML = "0" + String(timeDay);
+					}
+					else{
+						document.getElementById("date").innerHTML = String(timeDay);
+					}
+					document.getElementById("weekday").innerHTML = String(timeWeekday)
+					document.getElementById("mo").innerHTML = String(timeMon)
+				}
+				
+				if(timehr-localtimezoneFullhr+7 < 0 && timeMon == "Jan" && timeDay == 1){
+					document.getElementById("yr").innerHTML = String(timeYearFull - 1).slice(-2);
+				}else if(timehr-localtimezoneFullhr+7 > 24 && timeMon == "Dec" && timeDay == 31){
+					document.getElementById("yr").innerHTML = String(timeYearFull + 1).slice(-2);
+				}else{
+					document.getElementById("yr").innerHTML = String(timeYearFull).slice(-2);
+				}
+				
+				
+				
+				
+				console.log(timehr);
+				console.log(localtimezonehr);
+				console.log(localtimezonemin);
+				
+				if(localtimezonemin == 0){
+					document.getElementById("min").innerHTML = String(timeMin);
+					document.getElementById("sec").innerHTML = String(timeSec);
+					if(timeMin < 10){
+						document.getElementById("min").innerHTML = "0" + String(timeMin);
+						
+					}
+					if(timeSec < 10){
+						document.getElementById("sec").innerHTML = "0" + String(timeSec);
+					}
+				}else if(localhemisphere == "+"){
+					document.getElementById("min").innerHTML = String((timeMin + 60 - localtimezonemin) % 60);
+					document.getElementById("sec").innerHTML = String(timeSec);
+					if((timeMin + 60 - localtimezonemin) % 60 < 10){
+						document.getElementById("min").innerHTML = "0" + String((timeMin + 60 - localtimezonemin) % 60);
+						
+					}
+					if(timeSec < 10){
+						document.getElementById("sec").innerHTML = "0" + String(timeSec);
+					}
+				}
+			}
+			setInterval(updateTime, 1000);
+			updateTime();
+			var dateTime_now = new Date();
+			var dateTime_now_utc_str = dateTime_now.toString();
+			console.log(dateTime_now_utc_str);
+			
+			
+			//RADIO
+			const USERNAME = "astracelestine"; // Put your LastFM username here
+			const BASE_URL = `https://lastfm-last-played.biancarosa.com.br/${USERNAME}/latest-song`;
+			
+			const getTrack = async () => {
+			    const request = await fetch(BASE_URL);
+			    const json = await request.json();
+			    let status
+			
+			    let isPlaying = json.track['@attr']?.nowplaying || false;
+			
+			    if(!isPlaying) {
+			        document.getElementById("listening").innerHTML = `<p style="font-size:12px; margin-bottom: 1px; margin-top: 1px; margin-right: 0px; margin-left: 0px">DAB: No signal</p>`
+			        return;
+			    } else {
+			        // Trigger if a song is playing
+			    }
+			
+			    // Values:
+			    // COVER IMAGE: json.track.image[1]['#text']
+			    // TITLE: json.track.name
+			    // ARTIST: json.track.artist['#text']
+			
+			    document.getElementById("listening").innerHTML = `
+			    <div id="trackInfo">
+			   	<p style="font-size: 9px; margin-bottom: 1px; margin-top: 1px; margin-right: 0px; margin-left: 0px">Astra is listening to</p>
+			    <marquee style="height:20px; margin-top: 1px"><p id="trackName" style="margin-top: 0px;font-family:lcd-matrix, lcd-matrix-backup;">${json.track.name} - ${json.track.artist['#text']}</p></marquee>
+			    </div>
+			    `
+			};
+			
+			getTrack();
+			setInterval(() => { getTrack(); }, 10000);
+			
+			
+			
+			//NAVMENU
+			let interval1;
+			let interval2;
+			
+			
+			async function floppyholderclicked(){
+				document.getElementById("floppyholder").style.display = "none";
+				document.getElementById("floppy-home").style.marginLeft = "-800px";
+				document.getElementById("floppy-abtme").style.marginLeft = "-675px";
+			    document.getElementById("floppy-back").style.marginLeft = "-300px";
+			    document.getElementById("floppy-webresources").style.marginLeft = "-550px";
+			    document.getElementById("floppy-links").style.marginLeft = "-425px";
+				let incr = 40;
+				let leftie1 = parseInt(document.getElementById("floppy-back").style.marginLeft || 0, 10);
+				let leftie2 = parseInt(document.getElementById("floppy-webresources").style.marginLeft || 0, 10);
+				let leftie = parseInt(document.getElementById("floppy-home").style.marginLeft || 0, 10);
+				let leftie3 = parseInt(document.getElementById("floppy-abtme").style.marginLeft || 0, 10);
+				let leftie4 = parseInt(document.getElementById("floppy-links").style.marginLeft || 0, 10);
+				interval1 = setInterval(() => {
+					leftie += incr;
+					leftie1 += incr;
+					leftie2 += incr;
+					leftie3 += incr;
+					leftie4 += incr;
+					incr -= 1;
+					document.getElementById("floppy-home").style.marginLeft = leftie + "px"; // Apply the updated value
+					document.getElementById("floppy-webresources").style.marginLeft = leftie2 + "px"; // Apply the updated value
+					document.getElementById("floppy-back").style.marginLeft = leftie1 + "px"; // Apply the updated value
+					document.getElementById("floppy-abtme").style.marginLeft = leftie3 + "px"; // Apply the updated value
+					document.getElementById("floppy-links").style.marginLeft = leftie4 + "px"; // Apply the updated value
+				},10)
+				setTimeout(() => {
+			        clearInterval(interval1);  // Stop the interval after 5 seconds
+			    }, 500);
+			}
+			async function floppybackclicked(){
+				let decr = 40;
+				let leftie1 = parseInt(document.getElementById("floppy-back").style.marginLeft || 0, 10);
+				let leftie = parseInt(document.getElementById("floppy-home").style.marginLeft || 0, 10);
+				let leftie2 = parseInt(document.getElementById("floppy-webresources").style.marginLeft || 0, 10);
+				let leftie3 = parseInt(document.getElementById("floppy-abtme").style.marginLeft || 0, 10);
+				let leftie4 = parseInt(document.getElementById("floppy-links").style.marginLeft || 0, 10);
+				interval2 = setInterval(() => {
+					leftie -= decr;
+					leftie1 -= decr;
+					leftie2 -= decr;
+					leftie3 -= decr;
+					leftie4 -= decr;
+					decr += 1;
+					document.getElementById("floppy-home").style.marginLeft = leftie + "px"; // Apply the updated value
+					document.getElementById("floppy-back").style.marginLeft = leftie1 + "px"; // Apply the updated value
+					document.getElementById("floppy-webresources").style.marginLeft = leftie2 + "px"; // Apply the updated value
+					document.getElementById("floppy-abtme").style.marginLeft = leftie3 + "px"; // Apply the updated value
+					document.getElementById("floppy-links").style.marginLeft = leftie4 + "px"; // Apply the updated value
+				},10)
+				setTimeout(() => {
+			        clearInterval(interval2);  // Stop the interval after 5 seconds
+			    }, 500);
+			    document.getElementById("floppyholder").style.display = "block";
+			     // Apply the updated value
+			}
+			
+			
+			filmrollshow();
+			
+			async function filmextend(){
+				let incr = 40;
+				let leftie = parseInt(document.getElementById("filmreel").style.marginLeft || 0, 10);
+				interval0 = setInterval(() => {
+					leftie += incr;
+					incr -= 1;
+					
+					document.getElementById("filmreel").style.marginLeft = leftie + "px"; // Apply the updated value
+					
+				},10)
+				setTimeout(() => {
+			        clearInterval(interval0);  // Stop the interval after 5 seconds
+			    }, 500);
+			}
+			
+			let interval8;
+			async function filmright(){
+				
+				clearInterval(interval8);  // Stop the interval after 5 seconds
+				let incr = 30;
+				let leftie = parseInt(document.getElementById("filmreel").style.marginLeft || 0, 10);
+				if(leftie<9800){
+					interval8 = setInterval(() => {
+						leftie += incr;
+						document.getElementById("filmreel").style.marginLeft = leftie + "px"; // Apply the updated value
+						
+					},10)
+					setTimeout(() => {
+				        clearInterval(interval8);  // Stop the interval after 5 seconds
+				    }, 300);
+				}
+			}
+			async function filmleft(){
+				clearInterval(interval8);  // Stop the interval after 5 seconds
+				let incr = 30;
+				let leftie = parseInt(document.getElementById("filmreel").style.marginLeft || 0, 10);
+				if(leftie>850){
+					interval8 = setInterval(() => {
+						leftie -= incr;
+						document.getElementById("filmreel").style.marginLeft = leftie + "px"; // Apply the updated value
+						
+					},10)
+					setTimeout(() => {
+				        clearInterval(interval8);  // Stop the interval after 5 seconds
+				    }, 300);}
+			}
+			
+			async function filmrollshow(){
+				
+				document.getElementById("filmroll").style.marginLeft = "-400px";
+				document.getElementById("filmroll").style.rotate = "-1deg";
+	
+				let incr = 30;
+				let incr1 = 0.002
+				let leftie = parseInt(document.getElementById("filmroll").style.marginLeft || 0, 10);
+				let rotie = parseInt(document.getElementById("filmroll").style.rotate || 0, 10);
+				interval0 = setInterval(() => {
+					leftie += incr;
+					rotie += incr1
+					incr -= 0.7;
+					incr1 -= 0.0005;
+					document.getElementById("filmroll").style.marginLeft = leftie + "px"; // Apply the updated value
+					document.getElementById("filmroll").style.rotate = rotie + "deg"; // Apply the updated value
+				},10)
+				setTimeout(() => {
+			        clearInterval(interval0);  // Stop the interval after 5 seconds
+			        document.getElementById("filmroll").style.marginLeft = "227.3px"
+			        filmextend();
+			    }, 500);
+			    
+			    
+			}
+			
+			
+			
+			async function polaroidshow(){
+				document.getElementById("polaroid").style.marginLeft = "1500px";
+				document.getElementById("polaroid").style.rotate = "-1deg";
+	
+				let incr = 3;
+				let incr1 = 0.05
+				let leftie= parseInt(document.getElementById("polaroid").style.marginLeft || 0, 10);
+				let rotie = parseInt(document.getElementById("polaroid").style.rotate || 0, 10);
+				interval9 = setInterval(() => {
+					if(leftie>1155){
+						leftie-= incr;
+					}
+					rotie += incr1
+					incr -= 0.001;
+					incr1 += 0.0005;
+					document.getElementById("polaroid").style.marginLeft = leftie + "px"; // Apply the updated value
+					document.getElementById("polaroid").style.rotate = rotie + "deg"; // Apply the updated value
+				},1)
+				setTimeout(() => {
+			        clearInterval(interval9);  // Stop the interval after 5 seconds
+			        
+			    }, 800);
+			    
+			}
+			
+			
+			function buttonHover() {
+			    this.style.boxShadow = '0 0 0 1px #aaa, 0 0 0 2px #ddd, 0 0 0 3px #000';
+			}
+			function buttonActive() {
+			    this.style.color = '#fff';
+			    this.style.backgroundColor = '#666';
+			    this.style.boxShadow = `
+			        var(--button-hover-bezel),
+			        inset -1px -1px 0px 0px #888,
+			        inset -2px -2px 0px 0px #777,
+			        inset 1px 1px 0px 0px #444,
+			        inset 2px 2px 0px 0px #555`;
+			}
+			
+			function buttonInactive() {
+			    this.style.color = ''; // Reset text color
+			    this.style.backgroundColor = ''; // Reset background color
+			    this.style.boxShadow = 'inset -1px -1px 0px 0px #777, inset -2px -2px 0px 0px #aaa, inset 1px 1px 0px 0px #ddd, inset 2px 2px 0px 0px #fff'; // Reset box shadow
+			}
+			
+			
+        </script>
+    </body>
+</html>
